@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>파엠 만자천홍 데이터베이스</title>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <meta name="description" content="파엠 만자천홍 성장 시드 계산기">
+    <meta property="og:title" content="파엠 만자천홍 데이터베이스">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="파엠 만자천홍 성장 시드 계산기">
+    <meta property="og:site_name" content="파엠 만자천홍 데이터베이스">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/select2.min.css"/>
+
+    <style>
+        .unit-title {
+            font-weight: bold;
+            margin: 8px 0 4px;
+        }
+
+        .setting-row > div {
+            margin-bottom: 6px;
+        }
+
+        .stat-input {
+            width: 3.2em;
+            padding: 2px 4px;
+            text-align: center;
+        }
+
+        .stat-table td, .stat-table th {
+            text-align: center;
+            vertical-align: middle;
+            white-space: nowrap;
+        }
+
+        .stat-table .row-head {
+            text-align: left;
+            min-width: 15em;
+        }
+
+        .stat-table .row-head .select2-container {
+            display: block;
+            margin: 2px 0;
+        }
+
+        .stat-table tr.exam-row td {
+            background-color: #fff8e1;
+        }
+
+        .stat-table .gain-1 {
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+        .stat-table .gain-2 {
+            color: #fff;
+            background-color: #0d6efd;
+            font-weight: bold;
+        }
+
+        .stat-table .filled {
+            text-decoration: underline dotted;
+        }
+
+        .stat-table .capped {
+            color: #dc3545;
+        }
+
+        .stat-table .stat-detail {
+            display: block;
+            font-size: 0.75em;
+            color: #6c757d;
+        }
+
+        .stat-table .need-rate {
+            color: #6c757d;
+            font-weight: normal;
+        }
+
+        .growth-btn,
+        .save-row {
+            cursor: pointer;
+        }
+
+        .reroll-btn {
+            cursor: pointer;
+            text-decoration: underline dotted;
+        }
+
+        .stat-table .need-exam {
+            color: #b35c00;
+            font-size: 0.85em;
+            white-space: nowrap;
+        }
+
+        .stat-table tr.sum-row td, .stat-table td.sum-col, .stat-table th.sum-col {
+            border-left: 2px solid #adb5bd;
+        }
+
+        .stat-table td.del-cell {
+            width: 1%;
+            white-space: nowrap;
+        }
+
+        .help-btn {
+            padding: 0 6px;
+            line-height: 1.3;
+            border-radius: 50%;
+            font-weight: bold;
+        }
+
+        .stat-table .exam-cell .field-help {
+            display: block;
+            margin-top: 2px;
+            white-space: normal;
+            max-width: 32em;
+        }
+
+        .seed-text {
+            font-family: SFMono-Regular, Menlo, Consolas, monospace;
+        }
+
+        .exam-cell {
+            text-align: left !important;
+        }
+
+        .exam-cell > * {
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 4px;
+        }
+
+        #search-progress {
+            height: 1.4rem;
+        }
+
+        .help-list {
+            font-size: 0.9em;
+            color: #495057;
+        }
+    </style>
+</head>
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/select2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"
+        integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB"
+        crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"
+        integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13"
+        crossorigin="anonymous"></script>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light" id="navBar">
+    <div class="container-fluid" style="margin : 0 10px">
+        <a class="navbar-brand" href="index.html">만자천홍 데이터</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="container">
+    <br>
+    <div class="row">
+        <div class="col">
+            <h3>성장 시드 계산기</h3>
+            <label><input type=checkbox id="is-spoiler-avail">스포일러 표시</label>
+            <button type="button" id="copy-url" class="btn btn-outline-primary btn-sm ms-2">
+                <i class="bi bi-link-45deg"></i> 링크 복사
+            </button>
+            <button type="button" id="reset-all" class="btn btn-outline-secondary btn-sm">
+                <i class="bi bi-arrow-counterclockwise"></i> 초기화
+            </button>
+            <span id="copy-message" class="text-success small ms-2"></span>
+        </div>
+    </div>
+    <br>
+
+    <ul class="nav nav-tabs" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="tab-search" data-bs-toggle="tab" data-bs-target="#pane-search"
+                    type="button" role="tab">1. 시드 찾기</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-plan" data-bs-toggle="tab" data-bs-target="#pane-plan"
+                    type="button" role="tab">2. 육성 계획</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-saves" data-bs-toggle="tab" data-bs-target="#pane-saves"
+                    type="button" role="tab">3. 저장 데이터</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-help" data-bs-toggle="tab" data-bs-target="#pane-help"
+                    type="button" role="tab">사용법</button>
+        </li>
+    </ul>
+
+    <div class="tab-content">
+        <!-- 1. 시드 찾기 -->
+        <div class="tab-pane fade show active" id="pane-search" role="tabpanel">
+            <div class="row setting-row mt-3" id="search-settings"></div>
+            <div class="unit-title">레벨업 · 시험 기록 <small class="text-muted fw-normal">(실제 일어난 순서대로, 모르는 칸은 비워 두기)</small></div>
+            <div class="table-responsive">
+                <table class="table table-bordered table-sm stat-table" id="search-table"></table>
+            </div>
+            <div class="mb-3">
+                <button type="button" class="btn btn-outline-secondary btn-sm" id="search-add-level">
+                    <i class="bi bi-plus"></i> 레벨업 추가</button>
+                <button type="button" class="btn btn-outline-secondary btn-sm" id="search-add-exam">
+                    <i class="bi bi-plus"></i> 자격시험 추가</button>
+            </div>
+            <div class="row g-2 align-items-center mb-2">
+                <div class="col-auto">
+                    <button type="button" class="btn btn-primary btn-sm" id="search-start">
+                        <i class="bi bi-search"></i> 시드 찾기</button>
+                    <button type="button" class="btn btn-outline-danger btn-sm" id="search-stop" disabled>
+                        <i class="bi bi-stop-fill"></i> 중지</button>
+                </div>
+                <div class="col-auto">
+                    <label class="small">스레드 <select id="search-threads" class="form-select form-select-sm d-inline-block w-auto"></select></label>
+                </div>
+            </div>
+            <div class="progress mb-2 d-none" id="search-progress">
+                <div class="progress-bar" role="progressbar" style="width: 0%"></div>
+            </div>
+            <div id="search-result"></div>
+        </div>
+
+        <!-- 2. 육성 계획 -->
+        <div class="tab-pane fade" id="pane-plan" role="tabpanel">
+            <div class="row setting-row mt-3" id="plan-settings"></div>
+            <div class="unit-title">육성 계획 <small class="text-muted fw-normal">(게임에서도 같은 순서로 진행)</small></div>
+            <div class="table-responsive">
+                <table class="table table-bordered table-sm stat-table" id="plan-input"></table>
+            </div>
+            <div class="mb-3">
+                <button type="button" class="btn btn-outline-secondary btn-sm" id="plan-add-level">
+                    <i class="bi bi-plus"></i> 레벨업 구간 추가</button>
+                <button type="button" class="btn btn-outline-secondary btn-sm" id="plan-add-exam">
+                    <i class="bi bi-plus"></i> 자격시험 추가</button>
+            </div>
+            <div class="unit-title">예측 결과</div>
+            <div class="table-responsive">
+                <table class="table table-bordered table-sm stat-table" id="plan-result"></table>
+            </div>
+        </div>
+
+        <!-- 3. 저장 데이터 -->
+        <div class="tab-pane fade" id="pane-saves" role="tabpanel">
+            <div class="unit-title mt-3">저장된 육성 계획 <small class="text-muted fw-normal">(행을 클릭하면 2. 육성 계획으로 불러옴 · 이 브라우저에만 저장되니 내보내기로 백업 권장)</small></div>
+            <div class="d-flex flex-wrap gap-1 align-items-center mb-2">
+                <button type="button" class="btn btn-outline-primary btn-sm" id="saves-export" title="저장 데이터 전체를 JSON 파일로 받기 (백업 · 다른 기기로 옮기기)">
+                    <i class="bi bi-download"></i> 내보내기</button>
+                <button type="button" class="btn btn-outline-primary btn-sm" id="saves-import" title="내보내기로 만든 JSON 파일에서 저장 데이터 추가 (새 번호로 추가 · 이미 있는 것과 똑같은 항목은 건너뜀)">
+                    <i class="bi bi-upload"></i> 가져오기</button>
+                <button type="button" class="btn btn-outline-success btn-sm" id="saves-excel" title="저장된 육성 계획을 엑셀 파일로 받기 (계획마다 시트 하나 · 각 계획의 결과 표시 설정대로)">
+                    <i class="bi bi-file-earmark-spreadsheet"></i> 엑셀로 내보내기</button>
+                <input type="file" id="saves-import-file" accept=".json,application/json" hidden>
+                <button type="button" class="btn btn-outline-secondary btn-sm ms-2" id="saves-persist">영구 저장 요청</button>
+                <span class="small text-muted" id="persist-status"></span>
+                <button type="button" class="btn btn-outline-danger btn-sm ms-auto" id="saves-clear">
+                    <i class="bi bi-trash"></i> 데이터 전체 삭제</button>
+            </div>
+            <div id="saves-message" class="small ms-1 mb-2"></div>
+            <div class="table-responsive">
+                <table class="table table-bordered table-sm table-hover stat-table" id="saves-table"></table>
+            </div>
+        </div>
+
+        <!-- 사용법 -->
+        <div class="tab-pane fade" id="pane-help" role="tabpanel">
+            <div class="help-list mt-3">
+                <p><b>1. 시드 찾기</b></p>
+                <ul>
+                    <li>캐릭터, 첫 기록 직전 레벨, 현재 병종을 고르고 레벨업 결과를 실제 순서대로 입력합니다. 5회 이상 권장.</li>
+                    <li>능력치 증가 칸은 오른 만큼(0, 1, 2) 입력하고, 모르는 칸은 비워 둡니다.</li>
+                    <li>자격시험을 봤다면 그 위치에 시험 행을 넣습니다. 시험은 합격 여부와 관계없이 시드를 하나 소모합니다.
+                        성공률을 넣으면 합격/불합격도 비교에 씁니다.</li>
+                    <li>현재 능력치를 입력하면(게임 화면 값) 상한·시험 합격 보충까지 반영됩니다. 모르면 "능력치 모름"을 체크하세요.</li>
+                    <li>시드가 하나로 좁혀지면 "이 시드로 육성 계획"을 눌러 다음 단계로 넘어갑니다.</li>
+                </ul>
+                <p><b>2. 육성 계획</b></p>
+                <ul>
+                    <li>확정된 시드(기록 마지막 이후)에서 병종·탈것·레벨업 횟수·시험을 바꿔 가며 결과를 비교합니다.</li>
+                    <li>파란 숫자 = +1, 파란 배경 = +2, 점선 밑줄 = 최소 성장 보장으로 채워진 능력치, 빨간 숫자 = 상한.</li>
+                    <li>병종을 바꾸거나 시험을 보면 이후 결과가 모두 달라집니다. 게임에서도 계획과 같은 순서로 진행하세요.</li>
+                    <li>리롤 = 최소 성장 수를 못 채워 그 레벨업 판정을 처음부터 다시 한 횟수(최대 3회).</li>
+                    <li><b>동시 레벨업</b>(전차병·코끼리병 등 병종의 길이 있는 병종): 한 번의 경험치 획득으로 여러 레벨이 동시에 오르면
+                        그 레벨업 전체가 "최종 레벨 − 1" 기준으로 병종의 길 보너스를 받습니다(예: 33→37이면 4회 모두 Lv35 보너스).
+                        육성 계획은 "동시 레벨업" 칸에 2,3처럼, 시드 찾기는 "앞 기록과 동시 레벨업"을 체크합니다.</li>
+                    <li>병종 목록은 선택한 캐릭터가 될 수 있는 병종만 보여 줍니다(여성 전용·캐릭터별 제한 반영).</li>
+                </ul>
+                <p><b>참고</b></p>
+                <ul>
+                    <li>성장률 = 개인 + 병종 + 탈것(×배율) + 병종의 길 + 개인 패시브. 최소 성장 보장은 3부부터 바뀝니다.</li>
+                    <li>계산은 브라우저 안에서만 이루어집니다(WebAssembly로 멀티스레드 계산). 시드 전체 탐색은 PC 기준 수 초~수십 초입니다.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <br>
+</div>
+
+<!-- 병종의 길: 동시 레벨업 설명 -->
+<div class="modal fade" id="save-modal" tabindex="-1" aria-labelledby="save-title" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="save-title">육성 계획 저장</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="닫기"></button>
+            </div>
+            <div class="modal-body">
+                <label class="small text-muted" for="save-name">저장 이름</label>
+                <input type="text" class="form-control" id="save-name" maxlength="60" autocomplete="off">
+                <div class="invalid-feedback" id="save-name-error">이름을 입력하세요.</div>
+                <div class="small text-muted mt-2" id="save-link" hidden></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">취소</button>
+                <button type="button" class="btn btn-outline-success btn-sm" id="save-new">저장</button>
+                <button type="button" class="btn btn-success btn-sm" id="save-overwrite" hidden>덮어쓰기</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="rename-modal" tabindex="-1" aria-labelledby="rename-title" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="rename-title">이름 수정 <small class="text-muted" id="rename-id"></small></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="닫기"></button>
+            </div>
+            <div class="modal-body">
+                <label class="small text-muted" for="rename-name">저장 이름</label>
+                <input type="text" class="form-control" id="rename-name" maxlength="60" autocomplete="off">
+                <div class="invalid-feedback">이름을 입력하세요.</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">취소</button>
+                <button type="button" class="btn btn-primary btn-sm" id="rename-ok">변경</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="confirm-modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">확인</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="닫기"></button>
+            </div>
+            <div class="modal-body" id="confirm-body"></div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">취소</button>
+                <button type="button" class="btn btn-danger btn-sm" id="confirm-ok">확인</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="growth-modal" tabindex="-1" aria-labelledby="growth-title" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="growth-title">최종 성장률</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="닫기"></button>
+            </div>
+            <div class="modal-body" id="growth-body"></div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">닫기</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="reroll-modal" tabindex="-1" aria-labelledby="reroll-title" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="reroll-title">리롤 판정 난수</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="닫기"></button>
+            </div>
+            <div class="modal-body" id="reroll-body"></div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">닫기</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="road-help-modal" tabindex="-1" aria-labelledby="road-help-title" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="road-help-title">병종의 길 · 동시 레벨업</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="닫기"></button>
+            </div>
+            <div class="modal-body" id="road-help-body"></div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">닫기</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/js/nav.js"></script>
+<script>
+    $(document).ready(function () {
+        NavInitiator.initiate();
+    });
+</script>
+<script src="assets/js/spoiler.js"></script>
+<script type="module" src="growth-seed/app.js"></script>
+</body>
+</html>
