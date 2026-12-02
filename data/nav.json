@@ -17,6 +17,11 @@
         "title": "성장률 계산기",
         "href": "growth-cal.html",
         "child": []
+      },
+      {
+        "title": "성장 시드 계산기",
+        "href": "growth-seed.html",
+        "child": []
       }
     ]
   },
