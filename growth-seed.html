@@ -64,6 +64,26 @@
             font-weight: bold;
         }
 
+        .stat-table td.gain-cell {
+            cursor: pointer;
+            user-select: none;
+            min-width: 2.6em;
+        }
+
+        .stat-table td.gain-cell:hover {
+            outline: 2px solid #86b7fe;
+            outline-offset: -2px;
+        }
+
+        .stat-table td.gain-cell.gain-0 {
+            color: #adb5bd;
+        }
+
+        .stat-table td.gain-cell.gain-unknown {
+            color: #6c757d;
+            background-color: #e9ecef;
+        }
+
         .stat-table .filled {
             text-decoration: underline dotted;
         }
@@ -210,7 +230,13 @@
         <!-- 1. 시드 찾기 -->
         <div class="tab-pane fade show active" id="pane-search" role="tabpanel">
             <div class="row setting-row mt-3" id="search-settings"></div>
-            <div class="unit-title">레벨업 · 시험 기록 <small class="text-muted fw-normal">(실제 일어난 순서대로, 모르는 칸은 비워 두기)</small></div>
+            <div class="unit-title">레벨업 · 시험 기록 <small class="text-muted fw-normal">(실제 일어난 순서대로, 증가량 칸을 클릭해 0/1 전환)</small></div>
+            <div class="mb-2 d-flex align-items-center gap-1" id="gain-mode">
+                <input type="checkbox" class="btn-check" id="gain-mode-unknown" data-gain-mode="unknown" autocomplete="off">
+                <label class="btn btn-outline-secondary btn-sm" for="gain-mode-unknown">모름</label>
+                <input type="checkbox" class="btn-check" id="gain-mode-2" data-gain-mode="2" autocomplete="off">
+                <label class="btn btn-outline-primary btn-sm" for="gain-mode-2">2</label>
+            </div>
             <div class="table-responsive">
                 <table class="table table-bordered table-sm stat-table" id="search-table"></table>
             </div>
@@ -284,7 +310,7 @@
                 <p><b>1. 시드 찾기</b></p>
                 <ul>
                     <li>캐릭터, 첫 기록 직전 레벨, 현재 병종을 고르고 레벨업 결과를 실제 순서대로 입력합니다. 5회 이상 권장.</li>
-                    <li>능력치 증가 칸은 오른 만큼(0, 1, 2) 입력하고, 모르는 칸은 비워 둡니다.</li>
+                    <li>능력치 증가 칸은 클릭해서 0/1을 입력합니다. 2나 모름(-)은 위의 "2"·"모름" 스위치를 눌러 입력할 수 있습니다.</li>
                     <li>자격시험을 봤다면 그 위치에 시험 행을 넣습니다. 시험은 합격 여부와 관계없이 시드를 하나 소모합니다.
                         성공률을 넣으면 합격/불합격도 비교에 씁니다.</li>
                     <li>현재 능력치를 입력하면(게임 화면 값) 상한·시험 합격 보충까지 반영됩니다. 모르면 "능력치 모름"을 체크하세요.</li>
