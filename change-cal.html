@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>파엠 만자천홍 데이터베이스</title>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"/>
+
+    <meta name="description" content="파엠 만자천홍 데이터베이스">
+    <meta property="og:title" content="파엠 만자천홍 데이터베이스">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="파엠 만자천홍 데이터베이스">
+    <meta property="og:site_name" content="파엠 만자천홍 데이터베이스">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/bootstrap-table@1.22.1/dist/bootstrap-table.min.css"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/select2.min.css"/>
+
+    <style>
+        .class-dropdown {
+            margin-bottom: 6px;
+        }
+
+        .unit-title {
+            font-weight: bold;
+            margin: 8px 0 4px;
+        }
+
+        .input-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 16px;
+        }
+
+        .input-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .input-item label {
+            white-space: nowrap;
+            margin: 0;
+        }
+
+        .input-item input {
+            width: 80px;
+        }
+
+        .input-item select {
+            width: 80px;
+        }
+
+        .skill-req {
+            font-size: 0.8em;
+            color: #6c757d;
+        }
+
+        .badge-choice {
+            font-size: 0.7em;
+            vertical-align: middle;
+        }
+
+        #resultTable td, #resultTable th {
+            vertical-align: middle;
+        }
+
+        #resultTable th {
+            white-space: nowrap;
+            text-align: center;
+            width: 1%;
+        }
+
+        #resultTable .rate-value {
+            font-weight: bold;
+            font-size: 1.6em;
+            color: #0d6efd;
+        }
+
+        #resultTable .rate-value.zero {
+            color: #dc3545;
+        }
+
+        #resultTable .calc-value {
+            font-weight: bold;
+        }
+
+        #resultTable .calc-detail {
+            display: block;
+            font-size: 0.8em;
+            color: #6c757d;
+        }
+
+        .formula {
+            font-size: 0.85em;
+            color: #6c757d;
+        }
+    </style>
+</head>
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/select2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"
+        integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB"
+        crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"
+        integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13"
+        crossorigin="anonymous"></script>
+<script src="https://unpkg.com/bootstrap-table@1.22.1/dist/bootstrap-table.min.js"
+        crossorigin="anonymous"></script>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light" id="navBar">
+    <div class="container-fluid" style="margin : 0 10px">
+        <a class="navbar-brand" href="index.html">만자천홍 데이터</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="container">
+    <br>
+    <div class="row">
+        <div class="col">
+            <h3>클래스 체인지 합격률 계산기</h3>
+            <label><input type=checkbox id="is-spoiler-avail">스포일러 표시</label>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <div class="unit-title">클래스</div>
+            <select id="class" class="class-dropdown" style="width: 100%">
+            </select>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <div class="unit-title">캐릭터</div>
+            <div class="input-row">
+                <div class="input-item">
+                    <label for="level">레벨</label>
+                    <input type="number" id="level" class="form-control form-control-sm" min="1" max="99" value="1">
+                </div>
+                <div class="input-item">
+                    <label for="luck">행운</label>
+                    <input type="number" id="luck" class="form-control form-control-sm" min="0" max="99" value="0">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <div class="unit-title">기술 레벨</div>
+            <div class="input-row" id="skill-inputs">
+                <span class="text-muted small">클래스를 선택하면 필요한 기술이 표시됩니다.</span>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <!-- 결과 -->
+            <br>
+            <button type="button" id="copy-url" class="btn btn-outline-primary btn-sm">
+                <i class="bi bi-link-45deg"></i> 링크 복사
+            </button>
+            <span id="copy-message" class="text-success small ms-2"></span>
+            <br><br>
+            <div class="table-responsive">
+                <table id="resultTable" class="table table-bordered table-sm"></table>
+            </div>
+            <div class="formula">
+                합격률 = (100 − 감점폭 × 기술 부족 단계 + ⌈행운 ÷ 2⌉) × (100 − 레벨 감쇠)% <br>
+                · 택1 기술은 그중 가장 덜 부족한 기술 하나만 계산<br>
+                · 레벨 감쇠: 기준 레벨보다 1 부족 50%, 2 부족 68%, 3 부족 82%, 4 부족 92%, 5 부족 98%, 6 이상 부족 100%<br>
+                · 기술 요구치를 다 채우지 못하면 최대 99%<br>
+                · 기준 레벨: 초급직 5, 중급직 20, 상급직 35, 최상급직 45, 신장직 없음
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/js/nav.js"></script>
+<script>
+    $(document).ready(function () {
+        NavInitiator.initiate();
+    });
+</script>
+</body>
+</html>
+
+<script src="assets/js/spoiler.js"></script>
+
+<script>
+    // 게임 내부 기술 카테고리 순서 (class-cal.csv 컬럼 순서와 동일)
+    const SKILLS = [
+        {key: 'sword', label: '검'},
+        {key: 'lance', label: '창'},
+        {key: 'axe', label: '도끼'},
+        {key: 'bow', label: '활'},
+        {key: 'gauntlet', label: '격투'},
+        {key: 'black_magic', label: '흑마법'},
+        {key: 'white_magic', label: '백마법'},
+        {key: 'special', label: '특수'},
+        {key: 'infantry', label: '보행'},
+        {key: 'riding', label: '기마'},
+        {key: 'armor', label: '중갑'},
+        {key: 'flying', label: '비행'},
+        {key: 'authority', label: '지휘'}
+    ];
+
+    // 기술 레벨 1 ~ 12
+    const GRADES = ['E', 'E+', 'D', 'D+', 'C', 'C+', 'B', 'B+', 'A', 'A+', 'S', 'S+'];
+
+    const CLASS_RANK_TEXT = ['기본직', '초급직', '중급직', '상급직', '최상급직', '신장직'];
+
+    // Growth_09_経験補正 EID_不足レベル幸運 : 행운 보너스 계수 (모든 레벨 차이에서 50)
+    const LUCK_COEF = 50;
+    // Growth_09_経験補正 EID_不足レベル減衰 : 부족 레벨별 감쇠(%), 6 이상은 마지막 값
+    const LEVEL_DECAY = [0, 50, 68, 82, 92, 98, 100];
+
+    let classes = [];
+    // 선택한 기술 레벨 (클래스를 바꿔도 유지)
+    let skillValues = {};
+    let isRestoring = false;
+
+    function isSpoilerAvail() {
+        return $('#is-spoiler-avail').is(':checked');
+    }
+
+    // class-growth.html 과 동일하게 rank 5 이상을 스포일러로 취급
+    function isClassSpoiler(c) {
+        return Number(c.rank) > 4;
+    }
+
+    function rankText(c) {
+        return CLASS_RANK_TEXT[Number(c.rank) - 1] || '알 수 없음';
+    }
+
+    function findClass(name) {
+        return classes.find(function (c) {
+            return c.name === name;
+        });
+    }
+
+    function gradeText(value) {
+        return GRADES[value - 1] || '-';
+    }
+
+    function choiceKeys(cls) {
+        return cls.choice ? String(cls.choice).split('|') : [];
+    }
+
+    // 클래스가 요구하는 기술 (요구치가 있거나 택1 항목인 기술)
+    function requiredSkills(cls) {
+        let choice = choiceKeys(cls);
+        return SKILLS.filter(function (s) {
+            return Number(cls[s.key]) > 0 || choice.indexOf(s.key) >= 0;
+        });
+    }
+
+    function buildClassOptions() {
+        let showSpoiler = isSpoilerAvail();
+        let groups = [];
+        let groupMap = {};
+        classes.forEach(function (c) {
+            if (!showSpoiler && isClassSpoiler(c)) {
+                return;
+            }
+            let text = rankText(c);
+            if (!groupMap[text]) {
+                groupMap[text] = {text: text, children: []};
+                groups.push(groupMap[text]);
+            }
+            groupMap[text].children.push({id: c.name, text: c.name});
+        });
+        return [{id: '', text: ''}].concat(groups);
+    }
+
+    // 드롭다운 재생성. 기존 선택값이 목록에 남아 있으면 유지
+    function initDropdown($select, data, placeholder, value) {
+        if ($select.hasClass('select2-hidden-accessible')) {
+            $select.select2('destroy');
+        }
+        $select.empty();
+        $select.select2({
+            data: data,
+            placeholder: placeholder,
+            allowClear: true
+        });
+        let exists = $select.find('option').toArray().some(function (option) {
+            return option.value === value;
+        });
+        $select.val(exists ? value : '').trigger('change.select2');
+    }
+
+    // 선택한 클래스가 요구하는 기술만 드롭다운으로 표시
+    function renderSkillInputs() {
+        let $box = $('#skill-inputs').empty();
+        let cls = findClass($('#class').val());
+        if (!cls) {
+            $box.append($('<span class="text-muted small">').text('클래스를 선택하면 필요한 기술이 표시됩니다.'));
+            return;
+        }
+        let choice = choiceKeys(cls);
+        requiredSkills(cls).forEach(function (s) {
+            let $select = $('<select class="form-select form-select-sm skill-select">').attr('data-skill', s.key);
+            GRADES.forEach(function (g, i) {
+                $select.append($('<option>').val(i + 1).text(g));
+            });
+            $select.val(skillValues[s.key] || 1);
+            let $label = $('<label>').text(s.label);
+            if (choice.indexOf(s.key) >= 0) {
+                $label.append(' ').append($('<span class="badge bg-secondary badge-choice">').text('택1'));
+            }
+            let req = Number(cls[s.key]) || 0;
+            $label.append($('<span class="skill-req">').text(' (요구 ' + (req > 0 ? gradeText(req) : '-') + ')'));
+            $box.append($('<div class="input-item">').append($label, $select));
+        });
+    }
+
+    function readNumber(id, min) {
+        let v = parseInt($('#' + id).val(), 10);
+        return isNaN(v) ? min : Math.max(v, min);
+    }
+
+    // 실행파일의 합격률 계산 함수와 같은 순서로 계산
+    function calcRate(cls, level, luck) {
+        let penalty = Number(cls.penalty) || 0;
+        let choice = choiceKeys(cls);
+        let normal = [];
+        let choiceItems = [];
+        SKILLS.forEach(function (s) {
+            let req = Number(cls[s.key]) || 0;
+            let have = skillValues[s.key] || 1;
+            let lack = Math.max(req - have, 0);
+            let item = {skill: s, req: req, have: have, lack: lack};
+            if (choice.indexOf(s.key) >= 0) {
+                choiceItems.push(item);
+            } else if (req > 0) {
+                normal.push(item);
+            }
+        });
+
+        let base = 100;
+        normal.forEach(function (item) {
+            base -= item.lack * penalty;
+        });
+        let bestChoice = null;
+        choiceItems.forEach(function (item) {
+            if (!bestChoice || item.lack < bestChoice.lack) {
+                bestChoice = item;
+            }
+        });
+        if (bestChoice) {
+            base -= Math.min(bestChoice.lack, 100) * penalty;
+        }
+
+        let bonus = Math.floor((LUCK_COEF * luck + 99) / 100);
+        let classLevel = Number(cls.level) || 0;
+        let gap = classLevel - level;
+        let decay = gap <= 0 ? LEVEL_DECAY[0] : LEVEL_DECAY[Math.min(gap, LEVEL_DECAY.length - 1)];
+
+        let sum = Math.min(Math.max(base + bonus, 0), 100);
+        let rate = Math.floor(sum * Math.max(100 - decay, 0) / 100);
+        let capped = false;
+        if (base < 100 && rate > 99) {
+            rate = 99;
+            capped = true;
+        }
+        return {
+            penalty: penalty, normal: normal, choiceItems: choiceItems, bestChoice: bestChoice,
+            base: base, bonus: bonus, classLevel: classLevel, gap: gap, decay: decay,
+            sum: sum, rate: rate, capped: capped
+        };
+    }
+
+    function lackText(item, penalty) {
+        return item.skill.label + ' ' + gradeText(item.have) + ' / 요구 ' + gradeText(item.req)
+            + (item.lack > 0 ? ' → ' + item.lack + '단계 부족 (−' + item.lack * penalty + ')' : ' → 충족');
+    }
+
+    function row(label, $value) {
+        return $('<tr>').append($('<th>').text(label), $('<td>').append($value));
+    }
+
+    function render() {
+        let $table = $('#resultTable').empty();
+        let cls = findClass($('#class').val());
+        if (!cls) {
+            $table.append($('<tr>').append($('<td>').text('클래스를 선택하세요.')));
+            updateQueryString();
+            return;
+        }
+        let level = readNumber('level', 1);
+        let luck = readNumber('luck', 0);
+        let r = calcRate(cls, level, luck);
+        let $tbody = $('<tbody>');
+
+        $tbody.append(row('합격률', $('<span class="rate-value">').toggleClass('zero', r.rate === 0).text(r.rate + '%')));
+
+        // 기술
+        let $base = $('<div>').append($('<span class="calc-value">').text(r.base));
+        r.normal.forEach(function (item) {
+            $base.append($('<span class="calc-detail">').text(lackText(item, r.penalty)));
+        });
+        if (r.bestChoice) {
+            $base.append($('<span class="calc-detail">').text('택1 중 ' + lackText(r.bestChoice, r.penalty)));
+        }
+        $base.append($('<span class="calc-detail">').text('감점폭 ' + r.penalty + ' / 단계'));
+        $tbody.append(row('기술', $base));
+
+        // 행운
+        $tbody.append(row('행운', $('<div>')
+            .append($('<span class="calc-value">').text('+' + r.bonus))
+            .append($('<span class="calc-detail">').text('⌈행운 ' + luck + ' × ' + LUCK_COEF + '%⌉'))));
+
+        // 레벨
+        let levelDetail;
+        if (r.classLevel <= 0) {
+            levelDetail = '기준 레벨 없음';
+        } else if (r.gap <= 0) {
+            levelDetail = '기준 레벨 ' + r.classLevel + ' 이상';
+        } else {
+            levelDetail = '기준 레벨 ' + r.classLevel + ' → ' + r.gap + ' 부족';
+        }
+        $tbody.append(row('레벨', $('<div>')
+            .append($('<span class="calc-value">').text(r.decay > 0 ? '−' + r.decay + '%' : '감쇠 없음'))
+            .append($('<span class="calc-detail">').text(levelDetail))));
+
+        // 계산 과정
+        let steps = r.sum + '% × ' + (100 - r.decay) + '% = ' + Math.floor(r.sum * (100 - r.decay) / 100) + '%';
+        if (r.capped) {
+            steps += ' → 기술 요구치 미달로 최대 99%';
+        }
+        let $calc = $('<div>').append($('<span class="calc-detail">')
+            .text('(' + r.base + ' + ' + r.bonus + ', 0~100 범위) = ' + r.sum + '%'))
+            .append($('<span class="calc-detail">').text(steps));
+        $tbody.append(row('계산', $calc));
+
+        $table.append($tbody);
+        updateQueryString();
+    }
+
+    function buildShareUrl() {
+        let params = new URLSearchParams();
+        let name = $('#class').val();
+        if (name) {
+            params.set('c', name);
+        }
+        params.set('lv', readNumber('level', 1));
+        params.set('lk', readNumber('luck', 0));
+        let cls = findClass(name);
+        if (cls) {
+            requiredSkills(cls).forEach(function (s) {
+                params.set(s.key, skillValues[s.key] || 1);
+            });
+        }
+        if (isSpoilerAvail()) {
+            params.set('spoiler', '1');
+        }
+        return location.pathname + '?' + params.toString();
+    }
+
+    // 입력이 바뀔 때마다 주소창의 query string 갱신
+    function updateQueryString() {
+        if (isRestoring) {
+            return;
+        }
+        history.replaceState(null, '', buildShareUrl());
+    }
+
+    // query string 으로부터 입력값 복구
+    function restoreFromQueryString() {
+        let params = new URLSearchParams(location.search);
+        if (params.get('lv')) {
+            $('#level').val(params.get('lv'));
+        }
+        if (params.get('lk')) {
+            $('#luck').val(params.get('lk'));
+        }
+        SKILLS.forEach(function (s) {
+            let v = parseInt(params.get(s.key), 10);
+            if (v >= 1 && v <= GRADES.length) {
+                skillValues[s.key] = v;
+            }
+        });
+        let name = params.get('c') || '';
+        let cls = findClass(name);
+        // 공유된 링크에 스포일러 클래스가 포함되어 있으면 스포일러 표시를 켬 (쿠키는 변경하지 않음)
+        if (params.get('spoiler') === '1' || (cls && isClassSpoiler(cls))) {
+            $('#is-spoiler-avail').prop('checked', true);
+        }
+        return name;
+    }
+
+    function refreshClassDropdown(value) {
+        initDropdown($('#class'), buildClassOptions(), '클래스 선택', value !== undefined ? value : $('#class').val());
+        renderSkillInputs();
+    }
+
+    // 스포일러 체크박스 변경 시 호출
+    function applySpoilerFilter() {
+        if (classes.length === 0) {
+            return;
+        }
+        refreshClassDropdown();
+        render();
+    }
+    Spoiler.init(applySpoilerFilter);
+
+    $(function () {
+        $.getJSON('data/class-cal.json')
+            .done(function (data) {
+                classes = data;
+
+                isRestoring = true;
+                let name = restoreFromQueryString();
+                refreshClassDropdown(name);
+                isRestoring = false;
+
+                $('#class').on('change', function () {
+                    renderSkillInputs();
+                    render();
+                });
+                $('#level, #luck').on('input change', render);
+                $('#skill-inputs').on('change', '.skill-select', function () {
+                    skillValues[$(this).data('skill')] = Number($(this).val());
+                    render();
+                });
+                render();
+            })
+            .fail(function () {
+                $('#resultTable').html('<tr><td>데이터를 불러오지 못했습니다.</td></tr>');
+            });
+
+        $('#copy-url').on('click', function () {
+            let url = location.origin + buildShareUrl();
+            navigator.clipboard.writeText(url).then(function () {
+                $('#copy-message').text('링크가 복사되었습니다.');
+                setTimeout(function () {
+                    $('#copy-message').text('');
+                }, 2000);
+            }, function () {
+                prompt('아래 링크를 복사하세요', url);
+            });
+        });
+    });
+</script>
