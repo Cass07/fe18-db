@@ -86,6 +86,7 @@
                     <th data-field="class_skill_3" data-visible="false">클래스 스킬 3</th>
                     <th data-field="require" data-visible="false">요구치</th>
                     <th data-field="support" data-visible="false">지원보정치</th>
+                    <th data-field="movetype" data-visible="false" data-formatter="movetypeFormatter">이동타입</th>
                 </tr>
                 </thead>
             </table>
@@ -139,6 +140,18 @@
     const COMBAT_ART_SUFFIX = " (전투기술)";
     const fetchJson = url => fetch(url).then(res => res.ok ? res.json() : []).catch(() => []);
 
+    // movetype id -> name
+    let MOVETYPE_NAMES = {};
+
+    // "5,1" 처럼 구분자로 나뉜 경우 뒤쪽은 하마 상태
+    function movetypeFormatter(value) {
+        if (value === undefined || value === null || value === "") return value;
+        return String(value).split(",").map((id, i) => {
+            const name = MOVETYPE_NAMES[id.trim()] ?? id.trim();
+            return i === 0 ? name : name + "(하마)";
+        }).join(", ");
+    }
+
     function withSkillDesc(cell, descs) {
         if (cell === undefined || cell === null || cell === "" || cell === "-") return cell;
         return String(cell).split("<br>").map(name => {
@@ -147,7 +160,8 @@
         }).join("<br>");
     }
 
-    Promise.all([fetchJson("data/class_growth.json"), SkillIcon.load()]).then(([rows, skills]) => {
+    Promise.all([fetchJson("data/class_growth.json"), SkillIcon.load(), fetchJson("data/movetypeid.json")]).then(([rows, skills, movetypes]) => {
+        movetypes.forEach(m => { MOVETYPE_NAMES[String(m.id)] = m.name; });
         const descsByKind = {};
 
         descsByKind["클래스 마스터 스킬"] = {};

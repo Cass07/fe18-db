@@ -74,6 +74,10 @@
       {
         "title": "탈것",
         "href": "animal-growth.html"
+      },
+      {
+        "title": "지형 이동 코스트",
+        "href": "movetype.html"
       }
     ]
   },
