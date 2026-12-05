@@ -1,0 +1,50 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Noc_A_001,A,,녹투라,090Later5y,悲しみ,음……<br>온통 엉망진창이네……,
+MID_SE_Ism_Noc_A_002,A,,녹투라,090Later5y,期待,"이런 곳까지 같이 와 줘서 고마워, 하얀 사람.<br>오늘 뭔가 느낌이 왔거든.",
+MID_SE_Ism_Noc_A_003,A,,녹투라,090Later5y,困り,이 주변에 좋은 게<br>묻혀 있을 텐데……,
+MID_SE_Ism_Noc_A_004,A,,녹투라,090Later5y,喜び,……여기다!<br>이 커다란 잔해 밑이야!,
+MID_SE_Ism_Noc_A_005,A,,녹투라,090Later5y,期待,도와줘! 같이 들자!<br>영차!,
+MID_SE_Ism_Noc_A_006,A,,녹투라,090Later5y,ニコ,"오, 있다!<br>역시 내 감이 틀리지 않았네. 어디 보자……",
+MID_SE_Ism_Noc_A_007,A,,녹투라,090Later5y,悲しみ,……꽃 모양 장식인가. 꽃잎도 떨어져 나갔고<br>색도 바래서 엉망이잖아.,
+MID_SE_Ism_Noc_A_008,A,,녹투라,090Later5y,落ち込み,좀 더 예쁜 게 있을 줄 알았는데……<br>예상이 빗나갔네.,
+MID_SE_Ism_Noc_A_009,A,,,,,장식품을 원했나,<NCA>
+MID_SE_Ism_Noc_A_010,A,,,,,모든 일이 예상대로 되지는 않는다,<NCB>
+MID_SE_Ism_Noc_A_011,A,,녹투라,090Later5y,喜び同意,"응, 반짝이는 것에 대한 동경이 있었어.<br>도시 느낌 나잖아.",<ACA>
+MID_SE_Ism_Noc_A_012,A,,녹투라,090Later5y,企み,"뭐, 그건 그렇지만……<br>반짝이는 걸 갖고 싶었단 말이야.",<ACB>
+MID_SE_Ism_Noc_A_013,A,,녹투라,090Later5y,期待,"나, 화려한 곳에서 살고 싶어서 다그시온에 왔거든.<br>부족 녀석들한테 질리기도 했고……",
+MID_SE_Ism_Noc_A_014,A,,녹투라,090Later5y,喜び,검투사로서 싸울 때는 최고였어.<br>시합 후에 번화가를 산책하고는 했지.,
+MID_SE_Ism_Noc_A_015,A,,녹투라,090Later5y,企み,하지만 그런 건<br>평화로웠기에 가능했던 일이야.,
+MID_SE_Ism_Noc_A_016,A,,녹투라,090Later5y,企み,큰 전쟁이 시작되면서<br>내가 동경하던 도시 생활은 사라져 버렸지.,
+MID_SE_Ism_Noc_A_017,A,,녹투라,090Later5y,企み,이 시장도 텅 비어 버렸네. 전에는 사람도 많고<br>엄청 세련된 느낌이었는데 말이야.,
+MID_SE_Ism_Noc_A_018,A,,,,,반드시 원래대로 돌아올 거다,<NCA>
+MID_SE_Ism_Noc_A_019,A,,녹투라,090Later5y,苦笑い,이렇게 엉망진창인데?<br>아무리 그래도 힘들지 않을까……,
+MID_SE_Ism_Noc_A_020,A,,,,,아까 그 꽃 장식을 잠깐 빌릴 수 있나,<NCA>
+MID_SE_Ism_Noc_A_021,A,,녹투라,090Later5y,困り,빌려줄 수야 있는데……<br>이 너덜너덜한 걸로 뭐 하려고?,
+MID_SE_Ism_Noc_A_022,A,,이스마르,015_AHoodOff,真剣,………………,
+MID_SE_Ism_Noc_A_023,A,,녹투라,090Later5y,驚き,어!? 고쳤네!?<br>떨어졌던 꽃잎을 찾은 거야? 대체 언제……,
+MID_SE_Ism_Noc_A_024,A,,녹투라,090Later5y,喜び同意,"고마워.<br>당신, 꽤 손재주가 좋구나.",
+MID_SE_Ism_Noc_A_025,A,,녹투라,090Later5y,歓喜_ノクチュラ３部,후훗! 왠지 정말 이 도시도<br>원래대로 돌아올 것 같아.,
+MID_SE_Ism_Noc_A_026,A,,녹투라,090Later5y,期待,다시 멋진 도시 생활을 하고 싶어!<br>그러기 위해서라도 이 전쟁에서 이겨야겠네!,
+MID_SE_Ism_Noc_S_001,S,,녹투라,090Later5y,期待,"어서 와, 하얀 사람.<br>오늘 여기로 돌아올 줄 알았어.",
+MID_SE_Ism_Noc_S_002,S,,,,,어떻게 알았지?,<NCA>
+MID_SE_Ism_Noc_S_003,S,,녹투라,090Later5y,通常,왠지 그럴 것 같았거든.<br>느낌이 왔지.,
+MID_SE_Ism_Noc_S_004,S,,녹투라,090Later5y,喜び,전에는 예상이 조금 빗나가긴 했지만<br>오늘은 딱 맞혔네.,
+MID_SE_Ism_Noc_S_005,S,,녹투라,090Later5y,期待,"자, 이거. 그때의 꽃 장식이야.<br>당신이 돌아오면 주려고 했어.",
+MID_SE_Ism_Noc_S_006,S,,,,,고맙다,<NCA>
+MID_SE_Ism_Noc_S_007,S,,,,,다시 칠한 건가,<NCB>
+MID_SE_Ism_Noc_S_008,S,,녹투라,090Later5y,喜び,깨끗해졌지?<br>장인에게 다시 칠해 달라고 부탁했거든.,<ACA>
+MID_SE_Ism_Noc_S_009,S,,녹투라,090Later5y,ニコ,응.<br>솜씨 좋은 장인을 찾아가서 부탁했지.,<ACB>
+MID_SE_Ism_Noc_S_010,S,,녹투라,090Later5y,喜び,더 이상 색이 바래지 않도록 가장 좋은 도료로<br>잘 칠해 달라고 당부했어.,
+MID_SE_Ism_Noc_S_011,S,,녹투라,090Later5y,期待,그러니까 당신이 아무리 험난한 여행을 하더라도<br>멀쩡할 거야.,
+MID_SE_Ism_Noc_S_012,S,,,,,이미 눈치챈 것 같군,<NCA>
+MID_SE_Ism_Noc_S_013,S,,,,,『험난한 여행』?,<NCB>
+MID_SE_Ism_Noc_S_014,S,,녹투라,090Later5y,企み,……당연하지. 당신이 앞으로<br>사람들을 구하는 여행을 떠날 거라는 거 알아.,<ACA>
+MID_SE_Ism_Noc_S_015,S,,녹투라,090Later5y,企み,시치미 떼지 마. 어차피 사람들을 구한다느니<br>뭐니 하며 다시 여행을 떠날 거잖아.,<ACB>
+MID_SE_Ism_Noc_S_016,S,,녹투라,090Later5y,期待,이건 감이 아니야.<br>내가 아끼는 사람인 만큼 당신에 대해서는 잘 안다고.,
+MID_SE_Ism_Noc_S_017,S,,녹투라,090Later5y,企み,"뭐, 같이 갈 생각은 없지만.<br>난 다그시온을 떠날 생각이 없거든.",
+MID_SE_Ism_Noc_S_018,S,,녹투라,090Later5y,期待,원래 좋아하던 도시이기도 하고<br>복구 작업도 돕고 싶어서 말이지.,
+MID_SE_Ism_Noc_S_019,S,,녹투라,090Later5y,企み,그럼 당신과는 여기서 작별이네.<br>이 꽃 장식은 작별 선물이야.,
+MID_SE_Ism_Noc_S_020,S,,,,,소중히 간직하겠다,<NCA>
+MID_SE_Ism_Noc_S_021,S,,녹투라,090Later5y,企み,"그래, 나라고 생각하고 소중히 간직해 줘.<br>내가 꽃 같은 느낌은 아니지만……",
+MID_SE_Ism_Noc_S_022,S,,녹투라,NoFace,喜び,당신이 이걸 고친 것처럼<br>나도 내가 꿈꾸던 도시를 되찾겠어.,<RSDS>
+MID_SE_Ism_Noc_S_023,S,,녹투라,NoFace,ニコ,그때 다시 만나자.<br>당신이 놀라는 모습을 빨리 보고 싶은걸!,

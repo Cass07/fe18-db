@@ -1,0 +1,47 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Ned_A_001,A,,누디누,093Later5y,キメ,흡! 이얍! 하아아앗!,
+MID_SE_Ism_Ned_A_002,A,,,,,그건 나의 창술인가,<NCA>
+MID_SE_Ism_Ned_A_003,A,,누디누,093Later5y,喜び同意,네. 주제넘은 소리일지도 모르겠지만<br>창술을 눈으로 보고 익혔습니다.,
+MID_SE_Ism_Ned_A_004,A,,누디누,093Later5y,期待,지금은 흉내에 불과해도<br>응용을 하면 제 것으로 만들 수 있을 것 같습니다.,
+MID_SE_Ism_Ned_A_005,A,,누디누,093Later5y,期待,구세주님은 누구보다 강한 전사입니다.<br>당신의 기술을 배우면 저는 더 강해질 수 있겠죠……,
+MID_SE_Ism_Ned_A_006,A,,,,,왜 강함을 추구하지?,<NCA>
+MID_SE_Ism_Ned_A_007,A,,누디누,093Later5y,通常,………………<br>지금까지 딱히 생각해 본 적은 없었네요.,
+MID_SE_Ism_Ned_A_008,A,,누디누,093Later5y,通常,살라미스의 병사였던 시절부터<br>강해지고 싶다는 생각은 있었습니다.,
+MID_SE_Ism_Ned_A_009,A,,누디누,093Later5y,通常,주변 사람들한테 존경받는 가운데……<br>그 평가에 부끄럽지 않은 전사가 되겠다고 맹세했죠.,
+MID_SE_Ism_Ned_A_010,A,,,,,책임감이 강하군,<NCA>
+MID_SE_Ism_Ned_A_011,A,,,,,그것이 계기인가,<NCB>
+MID_SE_Ism_Ned_A_012,A,,누디누,093Later5y,企み,과찬이십니다……<br>하지만 의리나 양심만이 이유는 아닌 것 같습니다.,<ACA>
+MID_SE_Ism_Ned_A_013,A,,누디누,093Later5y,同意,네…… 하지만 그건 어디까지나<br>『계기』에 불과한 것 같습니다.,<ACB>
+MID_SE_Ism_Ned_A_014,A,,누디누,093Later5y,通常,지금의 저는<br>무엇보다 저를 위해 단련하고 있죠……,
+MID_SE_Ism_Ned_A_015,A,,누디누,093Later5y,通常,돌이켜 보면…… 강함에 대한 갈망이 더욱 커지는 걸<br>느꼈던 것은 나라를 떠났을 때였습니다.,
+MID_SE_Ism_Ned_A_016,A,,누디누,093Later5y,落ち込み,당시의 저에게는 아무것도 남아 있지 않았죠……<br>그저 혼자서 살아남아야 한다는 생각밖에 없었습니다.,
+MID_SE_Ism_Ned_A_017,A,,누디누,093Later5y,通常,강하지 않으면……<br>이 세상에서 살아갈 수 없으니까요.,
+MID_SE_Ism_Ned_A_018,A,,이스마르,015_AHoodOff,通常,………………,
+MID_SE_Ism_Ned_A_019,A,,누디누,093Later5y,通常,그렇게 자신을 단련하며 여행을 하고 용병이 되어……<br>전투 속에서 살아왔습니다.,
+MID_SE_Ism_Ned_A_020,A,,누디누,093Later5y,死,……저에게 있어 「강함」이란<br>삶의 기반 그 자체였군요……,
+MID_SE_Ism_Ned_A_021,A,,누디누,093Later5y,期待,"구세주님, 감사합니다.<br>덕분에 다시 한번 자신을 돌아볼 수 있었습니다.",
+MID_SE_Ism_Ned_A_022,A,,누디누,093Later5y,喜び,막연했던 감정이 확실히 정리된 기분이군요.<br>이를 계기로 정신도 단련해야겠습니다.,
+MID_SE_Ism_Ned_A_023,A,,,,,대화도 단련인가,<NCA>
+MID_SE_Ism_Ned_A_024,A,,누디누,093Later5y,喜び同意,네. 당신의 말씀에는 힘이 있습니다.<br>당신의 모든 말씀과 일거수일투족을 양식 삼아……,
+MID_SE_Ism_Ned_A_025,A,,누디누,093Later5y,喜び,저는 더 강해질 겁니다.<br>그리고 당신과 함께 싸우겠어요.,
+MID_SE_Ism_Ned_S_001,S,,누디누,093Later5y,キメ,……합! 흡! 이얍!<br>으랴아앗!,
+MID_SE_Ism_Ned_S_002,S,,누디누,093Later5y,喜び同意,"후우………………<br>돌아오셨군요, 구세주님.",
+MID_SE_Ism_Ned_S_003,S,,,,,놀라지 않는군,<NCA>
+MID_SE_Ism_Ned_S_004,S,,누디누,093Later5y,安らぎ,네. 당신처럼 강한 분이<br>그런 곳에서 죽을 리가 없으니까요.,
+MID_SE_Ism_Ned_S_005,S,,누디누,093Later5y,期待,언젠가 반드시 돌아오시리라<br>믿었기에 여기 있었습니다.,
+MID_SE_Ism_Ned_S_006,S,,누디누,093Later5y,喜び,"당신이 돌아오실 때까지 몇 년…… 아니, 몇십 년이<br>걸리든 기다릴 생각이었죠.",
+MID_SE_Ism_Ned_S_007,S,,누디누,093Later5y,喜び,솜씨가 녹슬지 않도록<br>창을 계속 휘두르며……,
+MID_SE_Ism_Ned_S_008,S,,,,,고맙다,<NCA>
+MID_SE_Ism_Ned_S_009,S,,,,,왜 그렇게까지……?,<NCB>
+MID_SE_Ism_Ned_S_010,S,,누디누,093Later5y,喜び否定,고마워하실 필요는 없습니다.<br>다만 한 가지…… 부탁이 있습니다.,<ACA>
+MID_SE_Ism_Ned_S_011,S,,누디누,093Later5y,通常,어떻게든 당신을 다시 만나고 싶었기 때문입니다.<br>제 소원을 이루기 위해서……,<ACB>
+MID_SE_Ism_Ned_S_012,S,,누디누,093Later5y,通常,……구세주님이야말로 가장 강한 전사.<br>이 세상에 둘도 없는 희대의 영웅이죠.,
+MID_SE_Ism_Ned_S_013,S,,누디누,093Later5y,呆れ,그런 당신의……<br>제자가 되고 싶습니다.,
+MID_SE_Ism_Ned_S_014,S,,누디누,093Later5y,苛立ち,세계의 명운을 건 싸움은 끝났습니다.<br>하지만 저는 더 강해지고 싶어요.,
+MID_SE_Ism_Ned_S_015,S,,누디누,093Later5y,深刻,대신 제 힘을 당신을 위해 바치겠습니다.<br>부디 당신 곁에 있게 해 주세요.,
+MID_SE_Ism_Ned_S_016,S,,,,,거절해도 따라올 것 같군,<NCA>
+MID_SE_Ism_Ned_S_017,S,,,,,그대가 있으면 든든하다,<NCB>
+MID_SE_Ism_Ned_S_018,S,,누디누,093Later5y,驚き,그럼…… 곁에 있는 것을<br>허락해 주시는 겁니까?,
+MID_SE_Ism_Ned_S_019,S,,누디누,093Later5y,ニコ,……감사합니다.,
+MID_SE_Ism_Ned_S_020,S,,누디누,NoFace,安らぎ,강함은 제 삶의 기반……<br>그리고 전장은 제가 살아가는 장소입니다.,<RSDS>
+MID_SE_Ism_Ned_S_021,S,,누디누,NoFace,安らぎ,"함께 살아가요, 구세주님.",

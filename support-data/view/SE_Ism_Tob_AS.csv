@@ -1,0 +1,53 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Tob_A_001,A,,토비아스,043Later5y,キメ,으랴아아아아앗!,
+MID_SE_Ism_Tob_A_002,A,,토비아스,043Later5y,悲しみ同意,후우~ 망자들은 오늘도 기운이 넘치네~<br>방금 전 녀석은 본 적이 있는 것 같구먼.,
+MID_SE_Ism_Tob_A_003,A,,토비아스,043Later5y,困り,"죽은 녀석은 저승에서 푹 쉬면 될 텐데 말이여~<br>안 그래, 구세주~?",
+MID_SE_Ism_Tob_A_004,A,,,,,동감이다,<NCA>
+MID_SE_Ism_Tob_A_005,A,,,,,저승에서 푹 쉬면 된다고?,<NCB>
+MID_SE_Ism_Tob_A_006,A,,토비아스,043Later5y,企み,"음, 그렇지~? 저승은 분명<br>기분 좋게 잘 수 있는 곳일 거여~",<ACA>
+MID_SE_Ism_Tob_A_007,A,,토비아스,043Later5y,悲しみ同意,그려. 원래 저승은<br>살라미스 사람에게 있어서 평온한 곳이거든~,<ACB>
+MID_SE_Ism_Tob_A_008,A,,토비아스,043Later5y,困り,조상을 구해 주신 유 파스님께서<br>올바르게 인도해 주시는 곳이라고~,
+MID_SE_Ism_Tob_A_009,A,,토비아스,043Later5y,困り,하지만 죽어도 이렇게 비틀비틀<br>일어나니 이게 맞나 싶구먼~,
+MID_SE_Ism_Tob_A_010,A,,토비아스,043Later5y,悲しみ否定,난 전사로서 많은 인간을 죽였지.<br>그리고 그만큼 많은 동포를 떠나보냈어~,
+MID_SE_Ism_Tob_A_011,A,,토비아스,043Later5y,死,녀석들은 모두 저승에서 기다리고 있을 테니<br>언젠가 나도 그곳에 가서 연회를 즐기자고……,
+MID_SE_Ism_Tob_A_012,A,,토비아스,043Later5y,落ち込み,"그렇게 생각했는데, 갑자기 돌아와서<br>덤벼들 거라고는 상상도 못 했지.",
+MID_SE_Ism_Tob_A_013,A,,토비아스,043Later5y,悲しみ否定,이러면 저승에서 기다리고 있으라는 말은<br>더 이상 할 수 없겠는걸~,
+MID_SE_Ism_Tob_A_014,A,,이스마르,015_AHoodOff,落ち込み,………………,
+MID_SE_Ism_Tob_A_015,A,,토비아스,043Later5y,歓喜_トビヤス３部,크하하하! 얌전히 기다리는 것도 못 하다니<br>정말 어쩔 수 없는 녀석들이군~!,
+MID_SE_Ism_Tob_A_016,A,,토비아스,043Later5y,真剣,"내가 한 번 더 죽여 줘야겠구먼!<br>한 번으로 안 되면 두 번, 세 번이라도 말이여~!",
+MID_SE_Ism_Tob_A_017,A,,,,,그대에게는 고민거리도 아니었나,<NCA>
+MID_SE_Ism_Tob_A_018,A,,토비아스,043Later5y,歓喜_トビヤス３部,그야 당연하지~! 이제 저승은 평온한 곳이 아니지만<br>그렇다고 해서 고민하거나 무서워할 필요도 없다고.,
+MID_SE_Ism_Tob_A_019,A,,토비아스,043Later5y,期待,지금까지 그랬던 것처럼 힘껏 싸울 뿐이여!<br>구세주도 안심하고 제대로 싸워~!,
+MID_SE_Ism_Tob_A_020,A,,토비아스,043Later5y,ニコ,발로르의 병사가 되더라도<br>내가 확실히 재워 줄 테니까~!,
+MID_SE_Ism_Tob_A_021,A,,,,,믿고 있다,<NCA>
+MID_SE_Ism_Tob_A_022,A,,,,,죽을 생각은 없다,<NCB>
+MID_SE_Ism_Tob_A_023,A,,토비아스,043Later5y,喜び,그려! 이 토비아스 빅토리노에게<br>맡겨 둬~!,<ACA>
+MID_SE_Ism_Tob_A_024,A,,토비아스,043Later5y,喜び,오오~ 그러냐!<br>그럼 괜찮겠군~! 크하하하!,<ACB>
+MID_SE_Ism_Tob_A_025,A,,토비아스,043Later5y,喜び同意,"자~ 가자, 구세주!<br>다음 전장이 우리를 기다리고 있다고~!",
+MID_SE_Ism_Tob_S_001,S,,,,,아무도 없나,<NCA>
+MID_SE_Ism_Tob_S_002,S,,토비아스,043Later5y,焦り,……으억!?,
+MID_SE_Ism_Tob_S_003,S,,이스마르,015_AHoodOff,焦り,………………!?,
+MID_SE_Ism_Tob_S_004,S,,토비아스,043Later5y,企み,"으음, 음냐…… 오오~! 구세주!<br>방금 건 좋은 일격이었어~!",
+MID_SE_Ism_Tob_S_005,S,,토비아스,043Later5y,企み,기분 좋게 자고 있었는데<br>옆구리를 제대로 얻어맞아서 잠이 확 깼다!,
+MID_SE_Ism_Tob_S_006,S,,,,,칭찬할 일인가?,<NCA>
+MID_SE_Ism_Tob_S_007,S,,,,,발로 차서 미안하다,<NCB>
+MID_SE_Ism_Tob_S_008,S,,토비아스,043Later5y,ニコ,"크하하하!<br>뭐, 나를 쓰러뜨릴 정도의 공격은 아니었지만~!",<ACA>
+MID_SE_Ism_Tob_S_009,S,,토비아스,043Later5y,歓喜_トビヤス３部,"아냐, 신경 쓰지 마!<br>난 낮잠 잘 때도 무적이니까~!",<ACB>
+MID_SE_Ism_Tob_S_010,S,,토비아스,043Later5y,真剣,그나저나!<br>………………으음~ 으으음……,
+MID_SE_Ism_Tob_S_011,S,,이스마르,015_AHoodOff,驚き,………………?,
+MID_SE_Ism_Tob_S_012,S,,토비아스,043Later5y,喜び同意,음! 좋아!<br>귀신은 아닌 것 같군!,
+MID_SE_Ism_Tob_S_013,S,,토비아스,043Later5y,ニコ,죽은 것도 잊고 돌아온 거였으면<br>바로 때려눕히려고 했지~,
+MID_SE_Ism_Tob_S_014,S,,,,,그래서 매복하고 있었나,<NCA>
+MID_SE_Ism_Tob_S_015,S,,토비아스,043Later5y,否定,아냐.<br>여기서 기다리고 있었던 건 그 때문이 아니라,
+MID_SE_Ism_Tob_S_016,S,,토비아스,043Later5y,同意,너한테 물어볼 게 있어서여~<br>이걸 물어볼 때까지는 절대 죽을 수 없거든.,
+MID_SE_Ism_Tob_S_017,S,,이스마르,015_AHoodOff,真剣,………………,
+MID_SE_Ism_Tob_S_018,S,,토비아스,043Later5y,真剣,저기………………,
+MID_SE_Ism_Tob_S_029,S,,토비아스,043Later5y,悲しみ同意,네 이름이 뭐였지~?,
+MID_SE_Ism_Tob_S_019,S,,토비아스,043Later5y,苦笑い,다들 구세주라고 불러서<br>나도 그렇게 불렀더니 잊어버렸어~,
+MID_SE_Ism_Tob_S_020,S,,토비아스,043Later5y,歓喜_トビヤス３部,크하하하! 하지만 오늘부터는 괜찮아~!<br>난 강한 녀석은 잊지 않으니까.,
+MID_SE_Ism_Tob_S_021,S,,토비아스,043Later5y,喜び同意,구세주는 세상을 구한 강자니<br>이름을 제대로 기억해 줄게~!,
+MID_SE_Ism_Tob_S_022,S,,,,,그거 고맙군,<NCA>
+MID_SE_Ism_Tob_S_023,S,,토비아스,043Later5y,ニコ,좋아! 일단은 축하연이다~! 전장 다음에는 다그다의<br>온갖 맛있는 음식이 우리를 기다리고 있다고!,
+MID_SE_Ism_Tob_S_024,S,,토비아스,NoFace,歓喜,크하하! 그건 그렇고<br>내가 죽기 전에 와서 다행이구먼!,<RSDS>
+MID_SE_Ism_Tob_S_025,S,,토비아스,NoFace,期待,네가 돌아올 때까지 여기서<br>계속 죽치고 있으려고 했는데 말이여~!,
+MID_SE_Ism_Tob_S_026,S,,토비아스,NoFace,ニコ,앞으로는 귀에 딱지가 앉을 정도로<br>이름을 불러 주겠어~!,

@@ -1,0 +1,52 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Hal_A_001,A,,하르빈,054Later5y,同意,……이 마을도 큰 피해를 입었어요.<br>하지만 다시 일어서려고 하고 있죠.,
+MID_SE_Ism_Hal_A_002,A,,하르빈,054Later5y,同意,저는 아까까지 마을 사람들을 도와<br>새로운 농지를 개척하고 있었어요.,
+MID_SE_Ism_Hal_A_003,A,,하르빈,054Later5y,同意,황무지를 괭이로 갈고 있었죠.<br>이 마을의 밭은 잔해에 파묻혀 버렸거든요.,
+MID_SE_Ism_Hal_A_004,A,,하르빈,054Later5y,ニコ,아! 그리고 요리하는 걸 돕거나<br>아이들 앞에서 곡예를 하기도 한답니다!,
+MID_SE_Ism_Hal_A_005,A,,하르빈,054Later5y,苦笑い,전쟁 중에 틈틈이 하는 거라<br>그리 많이는 못 하지만요……,
+MID_SE_Ism_Hal_A_006,A,,,,,힘들 것 같다,<NCA>
+MID_SE_Ism_Hal_A_007,A,,,,,열심히 하는군,<NCB>
+MID_SE_Ism_Hal_A_008,A,,하르빈,054Later5y,焦り,"거, 걱정 마세요!<br>전 원래 싸움을 좋아하는 사람이 아니라서……",<ACA>
+MID_SE_Ism_Hal_A_009,A,,하르빈,054Later5y,焦り,"아, 아니에요!<br>전 그저 마을에서 일을 돕는 것이 즐거워서……",<ACB>
+MID_SE_Ism_Hal_A_010,A,,하르빈,054Later5y,企み,……전장에서 돌아와 이렇게 평범한 생활을<br>하는 게 저한테는 휴식이나 다름없거든요.,
+MID_SE_Ism_Hal_A_011,A,,하르빈,054Later5y,苦笑い,"모두와 웃으며 시간을 보내다 보면<br>피로가 싹 가시죠. 이, 이상한가요? 잘 모르겠지만?",
+MID_SE_Ism_Hal_A_012,A,,하르빈,054Later5y,驚き,우와…… 멋진 미소……<br>구세주님은 역시 상냥하신 분이네요……,
+MID_SE_Ism_Hal_A_013,A,,하르빈,054Later5y,悲しみ否定,싸울 때는 정말 용감하고 강하셔서<br>전…… 그………………,
+MID_SE_Ism_Hal_A_014,A,,,,,무섭다고 생각했나?,<NCA>
+MID_SE_Ism_Hal_A_015,A,,하르빈,054Later5y,焦り,"그, 그게……!<br>조, 조금요……",
+MID_SE_Ism_Hal_A_016,A,,하르빈,054Later5y,苦笑い,"처음에는 그 ""백아의 사자""님이라<br>생각하니 황송해서……",
+MID_SE_Ism_Hal_A_017,A,,하르빈,054Later5y,企み,"보는 것만으로도 긴장했었는데……<br>지, 지금은 아니에요.",
+MID_SE_Ism_Hal_A_018,A,,하르빈,054Later5y,企み,지금처럼 작은 마을의 상황까지 걱정해 주시고<br>평범한 사람하고도 얘기해 주시는 따뜻한 분이며……,
+MID_SE_Ism_Hal_A_019,A,,하르빈,054Later5y,喜び同意,우리와 같은 사람이라는 것을<br>이젠 알거든요.,
+MID_SE_Ism_Hal_A_020,A,,하르빈,054Later5y,焦り,"……앗! 제, 제가<br>실례되는 말을 했나요!? 잘 모르겠지만!?",
+MID_SE_Ism_Hal_A_021,A,,,,,오히려 그렇게 말해 줘서 기쁘다,<NCA>
+MID_SE_Ism_Hal_A_022,A,,,,,동등한 입장에서 함께 힘내자,<NCB>
+MID_SE_Ism_Hal_A_023,A,,하르빈,054Later5y,企み,"……!<br>다, 다행이에요……!",<ACA>
+MID_SE_Ism_Hal_A_024,A,,하르빈,054Later5y,喜び,"……! 네, 네……!",<ACB>
+MID_SE_Ism_Hal_A_025,A,,하르빈,054Later5y,真剣,구세주님! 저는 마을 사람들을<br>좀 더 도와주고 올게요!,
+MID_SE_Ism_Hal_S_001,S,,하르빈,054Later5y,死,"『슬퍼하지 말라』……<br>『위대한 흰 새, 하얀 사자를 보내노니』……",
+MID_SE_Ism_Hal_S_002,S,,하르빈,054Later5y,悲しみ同意,부디 이 땅에 다시 구세주님을……<br>구세주님……을?,
+MID_SE_Ism_Hal_S_003,S,,하르빈,054Later5y,照れ,"아앗! 구, 구세주님!<br>돌아오셨군요! 다행이다……!",
+MID_SE_Ism_Hal_S_004,S,,,,,날 부르고 있었나,<NCA>
+MID_SE_Ism_Hal_S_005,S,,하르빈,054Later5y,照れ,네! 저…… 당신이 반드시<br>돌아오실 거라 믿고 있었어요.,
+MID_SE_Ism_Hal_S_006,S,,하르빈,054Later5y,照れ,그래서 「예언자 여호사밧의 시」를 읽고<br>구세주님을 부르는 주문을 외고 있었……,
+MID_SE_Ism_Hal_S_007,S,,하르빈,054Later5y,焦り,"……어, 어라? 모르시나요?<br>의미 없는 행동이었나!? 잘 모르겠지만!?",
+MID_SE_Ism_Hal_S_008,S,,하르빈,054Later5y,嫌悪,이렇게 하면 와 주실 거라고<br>마을 사람들이 그랬는데!?,
+MID_SE_Ism_Hal_S_009,S,,하르빈,054Later5y,悲しみ否定,"우, 웃지 마세요……",
+MID_SE_Ism_Hal_S_010,S,,하르빈,054Later5y,苦笑い,하지만…… 역시 뭔가<br>황송하네요……,
+MID_SE_Ism_Hal_S_011,S,,하르빈,054Later5y,悲しみ否定,"그 전설의 ""사자""님이 이렇게 몇 번이나<br>제 앞에 나타나다니…… 믿을 수 없어요……",
+MID_SE_Ism_Hal_S_012,S,,,,,그대를 만나러 왔다,<NCA>
+MID_SE_Ism_Hal_S_013,S,,하르빈,054Later5y,照れ,에엑!? 가……<br>감사합니다……,
+MID_SE_Ism_Hal_S_014,S,,하르빈,054Later5y,照れ,구세주님……<br>이걸로 역할은 끝난…… 건가요?,
+MID_SE_Ism_Hal_S_015,S,,,,,아직 도움이 필요한 사람들이 있다,<NCA>
+MID_SE_Ism_Hal_S_016,S,,,,,역할은 계속될 것이다,<NCB>
+MID_SE_Ism_Hal_S_017,S,,하르빈,054Later5y,落ち込み,그렇군요…… 왠지 당신이라면<br>그렇게 말씀하실 것 같았어요.,
+MID_SE_Ism_Hal_S_018,S,,하르빈,054Later5y,悲しみ否定,"저, 저도…… 따라가겠다는 말은 하지 않을게요.<br>왜냐면 저는 평범한 인간이고……",
+MID_SE_Ism_Hal_S_019,S,,하르빈,054Later5y,企み,당신은 누구보다 강하고 상냥하신……<br>모두의 영웅이니까요……,
+MID_SE_Ism_Hal_S_020,S,,,,,미안하다,<NCA>
+MID_SE_Ism_Hal_S_021,S,,,,,언젠가 다시 만날 수 있을 것이다,<NCB>
+MID_SE_Ism_Hal_S_022,S,,하르빈,054Later5y,企み,아니에요…… 미안해하지 마세요.,<ACA>
+MID_SE_Ism_Hal_S_023,S,,하르빈,054Later5y,苦笑い,역시…… 당신은 상냥하신 분이네요.,<ACB>
+MID_SE_Ism_Hal_S_024,S,,하르빈,NoFace,企み,가끔씩이라도 좋으니 돌아와 주세요……<br>기다릴 테니까요.,<RSDS>
+MID_SE_Ism_Hal_S_025,S,,하르빈,NoFace,企み,"전설의 ""사자""의 도래가 아니라……<br>당신이 다시 만나러 와 주실 그날을……",
+MID_SE_Ism_Hal_S_026,S,,하르빈,NoFace,照れ,언제까지나 기다리고 있을게요……!,

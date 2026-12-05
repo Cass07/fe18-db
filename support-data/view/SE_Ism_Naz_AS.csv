@@ -1,0 +1,60 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Naz_A_001,A,,나타,051Later5y,真剣,"이봐, 구세주! 할 얘기가 있어……<br>당신, 조정자지?",
+MID_SE_Ism_Naz_A_002,A,,,,,육체를 말하는 거라면 그렇다,<NCA>
+MID_SE_Ism_Naz_A_003,A,,,,,다른 사람한테 들었나?,<NCB>
+MID_SE_Ism_Naz_A_004,A,,나타,051Later5y,真剣,역시 그랬군. 겉모습뿐만이 아니야.<br>평범한 공격으로는 꿈쩍도 안 하는 튼튼한 육체……,<ACA>
+MID_SE_Ism_Naz_A_005,A,,나타,051Later5y,真剣,"아니, 싸우는 모습을 보고 알았어.<br>평범한 공격으로는 꿈쩍도 안 하는 튼튼한 육체……",<ACB>
+MID_SE_Ism_Naz_A_006,A,,나타,051Later5y,真剣,분명 강화 근육과 고밀도 골격이겠지.<br>게다가 심핵까지 갖추고 있잖아.,
+MID_SE_Ism_Naz_A_007,A,,나타,051Later5y,同意,"난 아나톨리아보다 성능이 떨어지도록<br>제조됐는데, 그쪽은 아닌 것 같네.",
+MID_SE_Ism_Naz_A_008,A,,나타,051Later5y,悲しみ否定,완전한 조정자로서의 당신이<br>만들어진 배경은 잘 모르겠지만……,
+MID_SE_Ism_Naz_A_009,A,,,,,제논의 생각이 궁금한가,<NCA>
+MID_SE_Ism_Naz_A_010,A,,나타,051Later5y,困り,그야 그렇지. 왜냐면 난 불완전하잖아?<br>쉽게 납득할 수 없다고.,
+MID_SE_Ism_Naz_A_011,A,,나타,051Later5y,悲しみ否定,하지만 신경 써 봤자 소용없겠지.<br>뭔가 사정이 있었을 거야.,
+MID_SE_Ism_Naz_A_012,A,,나타,051Later5y,悲しみ否定,선장은 항상 마을을<br>최우선으로 생각했으니까……,
+MID_SE_Ism_Naz_A_013,A,,나타,051Later5y,喜び同意,"뭐, 성능 얘기는 됐고……<br>당신은 나보다 늦게 제조됐지?",
+MID_SE_Ism_Naz_A_014,A,,나타,051Later5y,悲しみ同意,그렇구나………………<br>그럼……,
+MID_SE_Ism_Naz_A_015,A,,이스마르,015_AHoodOff,悲しみ,………………,
+MID_SE_Ism_Naz_A_016,A,,나타,051Later5y,ニコ,헤헤!<br>다시 말해서 내가 선배라는 소리네!,
+MID_SE_Ism_Naz_A_017,A,,나타,051Later5y,歓喜_ナジャ３部,이야~ 드디어 나보다 늦게 제조된 녀석을<br>만나서 기쁜걸!,
+MID_SE_Ism_Naz_A_018,A,,나타,051Later5y,期待,지금까지 막내 취급을 받을 때가 많았거든!<br>이제 더 이상 어린애라는 소리를 듣지 않아도 되겠어!,
+MID_SE_Ism_Naz_A_019,A,,나타,051Later5y,期待,"자, 어디 한번<br>선배라고 불러 봐!",
+MID_SE_Ism_Naz_A_020,A,,,,,나타 선배,<NCA>
+MID_SE_Ism_Naz_A_021,A,,,,,싫다,<NCB>
+MID_SE_Ism_Naz_A_022,A,,나타,051Later5y,歓喜_ナジャ３部,"그래! 하하,<br>뭔가 엄청 기분 좋은데!",<ACA>
+MID_SE_Ism_Naz_A_023,A,,나타,051Later5y,企み,"뭐야, 부끄러워서 그래?<br>뭐, 그런 투정도 용서해 줄까!",<ACB>
+MID_SE_Ism_Naz_A_024,A,,나타,051Later5y,喜び同意,좋아! 그럼 선배로서<br>여러모로 돌봐 주지!,
+MID_SE_Ism_Naz_A_025,A,,나타,051Later5y,喜び同意,"식사, 대련, 장보기……<br>뭐든 좋으니 언제든지 불러!",
+MID_SE_Ism_Naz_A_026,A,,,,,그럼 장 보러 갈까,<NCA>
+MID_SE_Ism_Naz_A_027,A,,나타,051Later5y,歓喜_ナジャ３部,"그래, 바로 가자!<br>많이 사도 내가 다 들어 줄게!",
+MID_SE_Ism_Naz_A_028,A,,나타,051Later5y,驚き,"……아, 그러고 보니 약 사 오랬는데<br>잊고 있었네…… 마침 잘됐다!",
+MID_SE_Ism_Naz_A_029,A,,이스마르,015_AHoodOff,企み,(……손이 많이 가는 선배군),
+MID_SE_Ism_Naz_S_001,S,,나타,051Later5y,真剣,이봐~~~~~~!<br>구세주~!!,
+MID_SE_Ism_Naz_S_002,S,,나타,051Later5y,嫌悪,"하아, 하아……!<br>쳇! 걱정하게 만들기는!",
+MID_SE_Ism_Naz_S_003,S,,나타,051Later5y,悔恨,그런 위험한 짓을 할 거였으면<br>미리 선배한테 상담했어야지!,
+MID_SE_Ism_Naz_S_004,S,,,,,미안하다,<NCA>
+MID_SE_Ism_Naz_S_005,S,,나타,051Later5y,嫌悪,"이봐, 정말 이해한 거 맞아……?<br>곤륜 마을이었으면 징벌방에 갇혔을 거라고!",
+MID_SE_Ism_Naz_S_006,S,,나타,051Later5y,苦笑い,"하아……<br>뭐, 어쨌든 무사해서 다행이야.",
+MID_SE_Ism_Naz_S_007,S,,나타,051Later5y,企み,"헷, 드디어 세상이 평화로워졌구나.<br>역시 당신이 없으면……",
+MID_SE_Ism_Naz_S_008,S,,나타,051Later5y,嫌悪,큭………………<br>으……,
+MID_SE_Ism_Naz_S_009,S,,이스마르,015_AHoodOff,焦り,………………!?,
+MID_SE_Ism_Naz_S_010,S,,나타,051Later5y,苦笑い,……괜찮아.<br>조금 현기증이 난 것뿐이야.,
+MID_SE_Ism_Naz_S_011,S,,나타,051Later5y,苦笑い,지금까지의 싸움에서 꽤 무리했으니<br>그에 대한 반동이 오는 거지.,
+MID_SE_Ism_Naz_S_012,S,,나타,051Later5y,企み,난 심핵이 없어서<br>내장에 부하가 더 많이 걸린다더라.,
+MID_SE_Ism_Naz_S_013,S,,나타,051Later5y,悲しみ同意,선장에게 들은 이야기로는…… 어느 순간부터 확<br>늙어서…… 다른 녀석들보다 빨리 죽는대.,
+MID_SE_Ism_Naz_S_014,S,,,,,그런데도 싸웠던 건가,<NCA>
+MID_SE_Ism_Naz_S_015,S,,,,,『무리』하게 만든 건 나인가,<NCB>
+MID_SE_Ism_Naz_S_016,S,,나타,051Later5y,苦笑い,당장 죽는 건 아니니까<br>걱정하지 마.,<ACA>
+MID_SE_Ism_Naz_S_017,S,,나타,051Later5y,苦笑い,그런 표정 짓지 마.<br>이 선배 걱정은 안 해도 된다고.,<ACB>
+MID_SE_Ism_Naz_S_018,S,,나타,051Later5y,期待,내가 결정한 일이야.<br>후회는 조금도 없어.,
+MID_SE_Ism_Naz_S_019,S,,나타,051Later5y,喜び同意,원래 알고 있었고…… 이렇게 이겨서<br>평화를 되찾았으니 대가는 싼 편이지.,
+MID_SE_Ism_Naz_S_020,S,,,,,지금이라도 심핵을……,<NCA>
+MID_SE_Ism_Naz_S_021,S,,나타,051Later5y,否定,어딘가 찾아 보면 있을지도 모르겠지만<br>그럴 생각은 없어.,
+MID_SE_Ism_Naz_S_022,S,,나타,051Later5y,企み,이게 내가 사는 방식이야. 마지막까지<br>수련과 기술 연마를 하고 싸우고 싸우다………………,
+MID_SE_Ism_Naz_S_023,S,,나타,051Later5y,同意,"……저기, 수명과 별개로<br>한 가지 부탁할 게 있어.",
+MID_SE_Ism_Naz_S_024,S,,나타,051Later5y,通常,그때가 오면……<br>당신이 지켜봐 줬으면 해.,
+MID_SE_Ism_Naz_S_025,S,,나타,051Later5y,企み,내가 후회 없이 눈감는 순간을…… 말이야.<br>……부탁해도 될까?,
+MID_SE_Ism_Naz_S_026,S,,,,,약속하지,<NCA>
+MID_SE_Ism_Naz_S_027,S,,나타,051Later5y,企み,헤헤…… 그래.<br>고마워.,
+MID_SE_Ism_Naz_S_028,S,,나타,051Later5y,企み,당신이 함께해 줄 거라 생각하니……<br>죽는 것도 무섭지 않은걸.,
+MID_SE_Ism_Naz_S_029,S,,나타,NoFace,ニコ,……좋아!<br>그때까지 실컷 즐겨 볼까!,<RSDS>
+MID_SE_Ism_Naz_S_030,S,,나타,NoFace,照れ,선배를 소중히 여겨야 하는 거 알지?<br>쭉 곁에 있어 달라고!,

@@ -1,0 +1,49 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Max_A_001,A,,맥심,028Later5y,喜び,구세주님.<br>찢어져 있던 군기를 수선했습니다.,
+MID_SE_Ism_Max_A_002,A,,,,,잡일을 맡겨서 미안하다,<NCA>
+MID_SE_Ism_Max_A_003,A,,맥심,028Later5y,企み,아닙니다…… 신경 쓰지 마세요.<br>이런 작업은 좋아하니까요.,
+MID_SE_Ism_Max_A_004,A,,맥심,028Later5y,期待,"저, 옛날에는 재봉사 밑에서 일을 배우며<br>먹고살았거든요.",
+MID_SE_Ism_Max_A_005,A,,맥심,028Later5y,喜び,만약 당신의 옷이 찢어져도<br>잘 수선해 드릴 테니 맡겨 주십시오!,
+MID_SE_Ism_Max_A_006,A,,맥심,028Later5y,企み,"바느질을 좋아한다니, 기사로서는<br>조금 박력이 부족할지도 모르겠지만요……",
+MID_SE_Ism_Max_A_007,A,,,,,박력을 드러내는 방법은 이미 알고 있을 거다,<NCA>
+MID_SE_Ism_Max_A_008,A,,,,,기사로서가 아닌 다른 방법도 있을 거다,<NCB>
+MID_SE_Ism_Max_A_009,A,,맥심,028Later5y,驚き,네……?<br>이미 알고 있다니 설마……,<ACA>
+MID_SE_Ism_Max_A_010,A,,맥심,028Later5y,驚き,네……?<br>기사로서가 아닌 다른 방법이라니 설마……,<ACB>
+MID_SE_Ism_Max_A_011,A,,맥심,028Later5y,苦笑い,「그 녀석」을<br>말씀하시는 건가요……?,
+MID_SE_Ism_Max_A_012,A,,맥심,028Later5y,焦り,어…… 어떻게 당신이 제스터를 아시는 거죠!?,
+MID_SE_Ism_Max_A_013,A,,,,,눈이 똑같다,<NCA>
+MID_SE_Ism_Max_A_014,A,,,,,투기장에서 그대를 보았다,<NCB>
+MID_SE_Ism_Max_A_015,A,,맥심,028Later5y,驚き,"이럴 수가…… 그 변장을 간파하신 겁니까.<br>아니, 그보다……",
+MID_SE_Ism_Max_A_016,A,,맥심,028Later5y,照れ,"당신이 알고 계셨다니……<br>부, 부끄럽군요……",
+MID_SE_Ism_Max_A_017,A,,맥심,028Later5y,照れ,광대 행세를 하던 때부터<br>알고 지낸 사이라면 몰라도……,
+MID_SE_Ism_Max_A_018,A,,맥심,028Later5y,落ち込み,"""지옥의 제스터""는 ""백아의 사자""라고도<br>불리는 분의 동료로 어울리지 않겠죠……",
+MID_SE_Ism_Max_A_019,A,,,,,신경 쓰지 않는다,<NCA>
+MID_SE_Ism_Max_A_020,A,,맥심,028Later5y,企み,……알겠습니다.<br>구세주님이 그렇게 말씀하신다면……,
+MID_SE_Ism_Max_A_021,A,,맥심,028Later5y,期待,무예와 바느질뿐만 아니라 제가 가진 모든 재능을<br>동원하여 당신을 돕겠습니다.,
+MID_SE_Ism_Max_A_022,A,,맥심,028Later5y,喜び,세상을 평화로 이끌기 위해서라도!<br>히…… 히힛! 하하하하하하~!!,
+MID_SE_Ism_Max_A_023,A,,,,,지금은 안 그래도 된다,<NCA>
+MID_SE_Ism_Max_S_001,S,,맥심,028Later5y,落ち込み,"으으…… 어, 어째서<br>돌아오시지 않는 거지……",
+MID_SE_Ism_Max_S_002,S,,맥심,028Later5y,落ち込み,기도가 부족한가……?<br>하지만 충분히 한 것 같은데……,
+MID_SE_Ism_Max_S_003,S,,맥심,028Later5y,驚き,……아! 제스터로서의 나도<br>기도를 드리면 두 사람 몫이 되려나!?,
+MID_SE_Ism_Max_S_004,S,,맥심,028Later5y,悪意,크큭. 불쌍한 어린 양아…… 네가 돌아오는 것과<br>피의 비가 내리는 것 중 어느 쪽이 더 빠를까……!,
+MID_SE_Ism_Max_S_005,S,,,,,뭐 하는 거지?,<NCA>
+MID_SE_Ism_Max_S_006,S,,맥심,028Later5y,焦り,우와아아악!?<br>구세주님!?,
+MID_SE_Ism_Max_S_007,S,,맥심,028Later5y,喜び,무사히 돌아오셨군요!<br>두 사람 몫의 기도를 드린 보람이 있었네요……!,
+MID_SE_Ism_Max_S_008,S,,맥심,028Later5y,企み,실은 당신에게 드리고 싶은 게 있는데……<br>제물로 바치게 되지 않아서 다행입니다.,
+MID_SE_Ism_Max_S_009,S,,,,,아름다운 외투다,<NCA>
+MID_SE_Ism_Max_S_010,S,,,,,바느질을 잘한다고는 들었는데 이 정도일 줄이야,<NCB>
+MID_SE_Ism_Max_S_011,S,,맥심,028Later5y,照れ,천을 아침노을 색깔로 염색했습니다.<br>우리가 되찾은 평화를 생각하며 만든 거예요.,<ACA>
+MID_SE_Ism_Max_S_012,S,,맥심,028Later5y,ニコ,후후…… 제가 당신에게 해 드릴 수 있는 게<br>무엇인지 열심히 생각해 보았습니다.,<ACB>
+MID_SE_Ism_Max_S_013,S,,맥심,028Later5y,通常,구세주님이라 하면 흰옷이라는 인상이 강하죠.<br>아마 하얀 사자라서 그런 거겠지만……,
+MID_SE_Ism_Max_S_014,S,,맥심,028Later5y,喜び,역할을 다하셨으니 이제 더 다양한 옷을<br>입으셔도 되지 않을까 싶었습니다.,
+MID_SE_Ism_Max_S_015,S,,맥심,028Later5y,期待,그래서 옷감을 마련하여 직접 바느질했죠.<br>……받아 주시겠습니까?,
+MID_SE_Ism_Max_S_016,S,,,,,그대 것은 없나?,<NCA>
+MID_SE_Ism_Max_S_017,S,,맥심,028Later5y,驚き,"? 제 것…… 말입니까?<br>저, 이건 당신을 위해……",
+MID_SE_Ism_Max_S_018,S,,,,,그대와 같은 옷을 입고 싶다,<NCA>
+MID_SE_Ism_Max_S_019,S,,맥심,028Later5y,喜び,……!<br>그거…… 멋지네요.,
+MID_SE_Ism_Max_S_020,S,,맥심,028Later5y,企み,모두의 구세주님과 같은 옷을 입는 것은<br>몹시 황송한 일입니다만……,
+MID_SE_Ism_Max_S_021,S,,맥심,028Later5y,照れ,당신이 그걸 원하시니……<br>더할 나위 없이 기쁩니다.,
+MID_SE_Ism_Max_S_022,S,,맥심,NoFace,喜び同意,돌아가면 외투뿐만 아니라 햇빛을 막아 주는<br>두건 같은 것도 서둘러 만들어야겠네요.,<RSDS>
+MID_SE_Ism_Max_S_023,S,,맥심,NoFace,安らぎ,짙은 나뭇잎 색깔이나 싱싱한 과일 색깔 등……<br>다양한 색채를 우리의 일상에 더하고 싶습니다.,
+MID_SE_Ism_Max_S_024,S,,맥심,NoFace,期待,착용감도 믿고 맡겨 주세요.<br>제가 최선을 다해 만들어 드릴 테니까요.,
+MID_SE_Ism_Max_S_025,S,,맥심,NoFace,照れ,당신과 같은 것을 공유하고……<br>많은 것을 나눌 수 있다면 무척 행복하겠죠.,
