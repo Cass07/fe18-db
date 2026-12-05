@@ -1,0 +1,58 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Sar_A_001,A,,사란,052Later5y,悲しみ同意,"……저, 구세주님.<br>용건이라는 게…… 뭔가요?",
+MID_SE_Ism_Sar_A_002,A,,사란,052Later5y,困り,! 이건……<br>당신이 자주 쓰는 창이네요.,
+MID_SE_Ism_Sar_A_003,A,,사란,052Later5y,困り,소중한 물건 아닌가요?<br>왜 저한테 주시는 거죠?,
+MID_SE_Ism_Sar_A_004,A,,,,,날 경계하고 있는 것 같으니까,<NCA>
+MID_SE_Ism_Sar_A_005,A,,사란,052Later5y,悲しみ否定,………………<br>눈치채셨군요.,
+MID_SE_Ism_Sar_A_006,A,,사란,052Later5y,否定,……이미 알고 계시니 말씀드릴게요.<br>전 구세주님을 완전히 믿지는 않아요.,
+MID_SE_Ism_Sar_A_007,A,,사란,052Later5y,同意,함께 싸우고 있는 사람들은 물론<br>백성들도 당신을 따르고 있죠……,
+MID_SE_Ism_Sar_A_008,A,,사란,052Later5y,呆れ,갑자기 나타난 강력한 영웅.<br>악신 발로르를 쓰러뜨릴 자.,
+MID_SE_Ism_Sar_A_009,A,,사란,052Later5y,同意,종말로 치닫는 세상 속에서 절망에 빠진 사람들에게<br>당신은 그야말로 희망의 빛이에요.,
+MID_SE_Ism_Sar_A_010,A,,사란,052Later5y,悲しみ否定,그런데 이럴 때 딱 그런 존재가 나타나다니<br>아무리 생각해도 타이밍이 너무 완벽해요……,
+MID_SE_Ism_Sar_A_011,A,,,,,………………,<NCA>
+MID_SE_Ism_Sar_A_012,A,,,,,조정자도 비슷한 존재 아닌가,<NCB>
+MID_SE_Ism_Sar_A_013,A,,사란,052Later5y,落ち込み,과묵한 분이라는 건 알고 있지만……<br>뭐라고 말 좀 해 보세요……,<ACA>
+MID_SE_Ism_Sar_A_014,A,,사란,052Later5y,同意,당신은 조정자죠?<br>저도 곤륜 마을 출신이라서 알아요.,<ACA>
+MID_SE_Ism_Sar_A_015,A,,사란,052Later5y,落ち込み,그렇게 말씀하셔도……<br>하지만…… 어떻게 보면 사실일지도 모르겠네요.,<ACB>
+MID_SE_Ism_Sar_A_016,A,,사란,052Later5y,同意,세상과의 교섭을 위해 만들어지는 조정자 역시<br>사람들에게 딱 필요한 존재겠죠.,<ACB>
+MID_SE_Ism_Sar_A_017,A,,사란,052Later5y,同意,그리고 당신이 조정자로<br>태어났다는 건 알고 있어요.,<ACB>
+MID_SE_Ism_Sar_A_018,A,,사란,052Later5y,悲しみ否定,그치만 역시 당신은 뭔가<br>다른 것 같은 느낌이 자꾸 드네요.,
+MID_SE_Ism_Sar_A_019,A,,사란,052Later5y,同意,전 배양조에서 나온 직후의 아나톨리아와<br>나타랑 함께 산 적이 있어요.,
+MID_SE_Ism_Sar_A_020,A,,사란,052Later5y,同意,게다가 다른 조정자도 본 적이 있기에<br>그런대로 잘 알고 있죠.,
+MID_SE_Ism_Sar_A_021,A,,사란,052Later5y,悲しみ同意,그들과 비교해도 당신은 이질적이에요.<br>왜인지는 모르겠지만……,
+MID_SE_Ism_Sar_A_022,A,,이스마르,015_AHoodOff,落ち込み,………………,
+MID_SE_Ism_Sar_A_023,A,,사란,052Later5y,呆れ,정체를 알 수 없는 자가 아무런 망설임도 욕심도 없이<br>목숨까지 바칠 각오로 헌신하다니……,
+MID_SE_Ism_Sar_A_024,A,,사란,052Later5y,真剣,뭔가 꿍꿍이가 있어 보인다는 건 아니지만……<br>인간미가 느껴지지 않아요……,
+MID_SE_Ism_Sar_A_025,A,,사란,052Later5y,困り,아나톨리아도 막 여행을 시작했을 때는<br>망설인 적이 있었는데 말이죠……,
+MID_SE_Ism_Sar_A_026,A,,사란,052Later5y,困り,그래서 전 당신이 의심스러워……<br>신원을 조사할 생각까지 했어요.,
+MID_SE_Ism_Sar_A_027,A,,,,,그런 관점도 필요하다,<NCA>
+MID_SE_Ism_Sar_A_028,A,,,,,딱히 상관없다,<NCB>
+MID_SE_Ism_Sar_A_029,A,,사란,052Later5y,嫌悪,……! 그런가요.<br>이렇게까지 말했는데 전혀 동요하지 않으시네요……,
+MID_SE_Ism_Sar_A_030,A,,사란,052Later5y,呆れ,분명 샅샅이 조사한다고 해도 당신은<br>결백하겠죠…… 이 창은 돌려드릴게요.,
+MID_SE_Ism_Sar_A_031,A,,,,,정말 괜찮나?,<NCA>
+MID_SE_Ism_Sar_A_032,A,,사란,052Later5y,同意,네. 저도 당신을 적이라고<br>생각했던 건 아니니까요.,
+MID_SE_Ism_Sar_A_033,A,,사란,052Later5y,真剣,그래도 모처럼 허락을 받았으니……<br>당분간 납득이 될 때까지 당신에 대해 알아볼게요.,
+MID_SE_Ism_Sar_S_001,S,,사란,052Later5y,落ち込み,……줄곧 싫어했던 신전을<br>제 발로 찾아올 줄이야.,
+MID_SE_Ism_Sar_S_002,S,,사란,052Later5y,落ち込み,기도하고 싶지는 않지만……<br>그래도……,
+MID_SE_Ism_Sar_S_003,S,,사란,052Later5y,焦り,"!? 구, 구세주님!?<br>무사하셨군요……!?",
+MID_SE_Ism_Sar_S_004,S,,사란,052Later5y,嫌悪,"저, 신성 마법을 쓸 수 있거든요!<br>혹시 어딘가 아픈 곳이 있다면……",
+MID_SE_Ism_Sar_S_005,S,,,,,괜찮다,<NCA>
+MID_SE_Ism_Sar_S_006,S,,사란,052Later5y,落ち込み,그런가요……?<br>다행이다……,
+MID_SE_Ism_Sar_S_007,S,,사란,052Later5y,企み,……또 이렇게 얘기할 수 있어서<br>정말 기뻐요.,
+MID_SE_Ism_Sar_S_008,S,,사란,052Later5y,悲しみ否定,전에 당신이 의심스럽다고 말한 적이 있었잖아요?<br>그때 일을 제대로 사과하고 싶어서……,
+MID_SE_Ism_Sar_S_009,S,,,,,딱히 신경 쓰지 않는다,<NCA>
+MID_SE_Ism_Sar_S_010,S,,,,,솔직히 잊고 있었다,<NCB>
+MID_SE_Ism_Sar_S_011,S,,사란,052Later5y,苦笑い,정말 신경 안 쓰고 계신 것 같네요.<br>당신답다고 해야 할까요.,<ACA>
+MID_SE_Ism_Sar_S_012,S,,사란,052Later5y,焦り,"네에!? 그, 그건……<br>조금 서운하네요.",<ACB>
+MID_SE_Ism_Sar_S_013,S,,사란,052Later5y,企み,"저번에 말씀드린 대로……<br>저, 구세주님에 대해 알아봤어요.",
+MID_SE_Ism_Sar_S_014,S,,사란,052Later5y,喜び同意,그리고 알게 되었죠.<br>당신은 매우…… 매력적인 사람이라는 것을요.,
+MID_SE_Ism_Sar_S_015,S,,사란,052Later5y,企み,과묵하고 수수께끼 같은 사람이지만……<br>행동에서 상냥함을 엿볼 수 있었어요.,
+MID_SE_Ism_Sar_S_016,S,,사란,052Later5y,企み,자신을 돌보지 않고 헌신한 것도 전부 세상을<br>위해서였다는 걸 드디어 알게 되었죠.,
+MID_SE_Ism_Sar_S_017,S,,사란,052Later5y,同意,전 지금 진심으로<br>당신을 경애하고 있어요.,
+MID_SE_Ism_Sar_S_018,S,,사란,052Later5y,苦笑い,그렇게 조사해 봐야 아느냐고<br>하시면 할 말은 없지만……,
+MID_SE_Ism_Sar_S_019,S,,,,,나도 그대를 알고 싶다,<NCA>
+MID_SE_Ism_Sar_S_020,S,,사란,052Later5y,驚き,"네?<br>저, 저를……요?",
+MID_SE_Ism_Sar_S_021,S,,사란,052Later5y,苦笑い,분명 재미없을 거예요.<br>별다른 경력도 없는걸요.,
+MID_SE_Ism_Sar_S_022,S,,사란,052Later5y,照れ,하지만…… 당신이<br>제 모든 것을 알아주셨으면 해요.,
+MID_SE_Ism_Sar_S_023,S,,사란,NoFace,死,솔직하게 다 이야기하지는…… 않겠어요.<br>그러니 스스로 알아봐 주세요.,<RSDS>
+MID_SE_Ism_Sar_S_024,S,,사란,NoFace,照れ,왜냐면 당신이 제게 관심을 가져 주시는 게<br>정말 기쁘거든요.,

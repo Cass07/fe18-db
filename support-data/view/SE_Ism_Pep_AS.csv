@@ -1,0 +1,54 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Pep_A_001,A,,페페,089Later5y,喜び,구세주!<br>방금 전 전투도 훌륭했다!,
+MID_SE_Ism_Pep_A_002,A,,페페,089Later5y,期待,그 상황에서 대담하게 군대를 움직인 전략은<br>정말 뛰어나더구나.,
+MID_SE_Ism_Pep_A_003,A,,페페,089Later5y,ニコ,마치 정령의 가호를 받은<br>왕과 같았다!,
+MID_SE_Ism_Pep_A_004,A,,,,,난 왕이 될 자격이 없다,<NCA>
+MID_SE_Ism_Pep_A_005,A,,페페,089Later5y,期待,"뭘 겸손해하는 거냐. 구세주는<br>그야말로 왕, 아니, 영웅이라고 불려도 손색없다.",
+MID_SE_Ism_Pep_A_006,A,,페페,089Later5y,通常,군더더기 없이 정확하고 간결한 지시를 내려서<br>모든 병사들에게 신뢰받지.,
+MID_SE_Ism_Pep_A_007,A,,페페,089Later5y,落ち込み,그대의 재능은……<br>짐도 도저히 따라갈 수 없다는 생각이 들 정도다.,
+MID_SE_Ism_Pep_A_008,A,,,,,풀 죽은 건가?,<NCA>
+MID_SE_Ism_Pep_A_009,A,,페페,089Later5y,歓喜_ペペ３部,하하하. 이런 짐의 모습이 의외인가?<br>짐은 물론 위대한 브리기트의 왕이지만……,
+MID_SE_Ism_Pep_A_010,A,,페페,089Later5y,企み,다그다의 땅에서는<br>그저 애송이에 불과하다는 사실을 잘 알고 있다.,
+MID_SE_Ism_Pep_A_011,A,,,,,귀국할 생각은 없는가?,<NCA>
+MID_SE_Ism_Pep_A_012,A,,,,,왜 그대는 이 땅에서 싸우는 건가?,<NCB>
+MID_SE_Ism_Pep_A_013,A,,페페,089Later5y,同意,그래.<br>이 땅에서 해야 할 일이 남아 있기 때문이니라.,<ACA>
+MID_SE_Ism_Pep_A_014,A,,페페,089Later5y,通常,……처음에는<br>오로지 우리 나라를 위해서였느니라.,<ACB>
+MID_SE_Ism_Pep_A_015,A,,페페,089Later5y,死,짐은 아름다운 정령의 섬……<br>브리기트를 지킬 의무가 있다.,
+MID_SE_Ism_Pep_A_016,A,,페페,089Later5y,通常,그래서 대륙을 뒤흔드는 전쟁을<br>끝까지 지켜봐야 한다고 생각했지.,
+MID_SE_Ism_Pep_A_017,A,,페페,089Later5y,通常,소국인 우리 나라가 전쟁으로 피해를 입지 않도록<br>신속하게 끝내고 싶은 마음도 있었다.,
+MID_SE_Ism_Pep_A_018,A,,페페,089Later5y,通常,모든 것은 고국을 위해서라고 생각하며<br>이국땅의 전장을 누비었지……,
+MID_SE_Ism_Pep_A_019,A,,페페,089Later5y,通常,……하지만 이제 싸우는 이유는 그뿐만이 아니다.,
+MID_SE_Ism_Pep_A_020,A,,페페,089Later5y,期待,"이 땅에서 많은 것을 배우고, 많은 친구를 얻었지.<br>그리고 구세주와 같은 영웅을 만날 수 있었다.",
+MID_SE_Ism_Pep_A_021,A,,페페,089Later5y,通常,이처럼 다그다의 땅에서…… 큰 은혜를 받았는데<br>못 본 체할 수는 없는 노릇 아니겠느냐!,
+MID_SE_Ism_Pep_A_022,A,,페페,089Later5y,死,이건……<br>왕으로서의 책무가 아니다.,
+MID_SE_Ism_Pep_A_023,A,,페페,089Later5y,真剣,펜로즈 페르그리누스라는 이름을 가진<br>한 사람의 생각이니라!,
+MID_SE_Ism_Pep_A_024,A,,,,,의리가 두텁군,<NCA>
+MID_SE_Ism_Pep_A_025,A,,페페,089Later5y,喜び同意,그래! 아버님과 「송곳니」들이<br>아무리 귀국하라고 해도 짐은 남을 것이다!,
+MID_SE_Ism_Pep_A_026,A,,페페,089Later5y,喜び同意,그대와 함께 끝까지 싸우겠노라!,
+MID_SE_Ism_Pep_S_001,S,,페페,089Later5y,歓喜_ペペ３部,"……구세주!!<br>아주, 아주 잘 돌아왔다……!!",
+MID_SE_Ism_Pep_S_002,S,,페페,089Later5y,期待,"하아, 하아…… 이것도 정령의 가호인가……<br>정말 다행이구나……!",
+MID_SE_Ism_Pep_S_003,S,,페페,089Later5y,ニコ,고맙다!<br>다그다의 땅에 깃든 정령들이여!!!,
+MID_SE_Ism_Pep_S_004,S,,,,,꽤 서둘러 온 것 같군,<NCA>
+MID_SE_Ism_Pep_S_005,S,,페페,089Later5y,通常,뭐…… 그대가 돌아올 때까지<br>제도에 머무를 생각이었으나……,
+MID_SE_Ism_Pep_S_006,S,,페페,089Later5y,落ち込み,브리기트에서 수행인들이 짐을 데리러 오는 바람에<br>쫓아오는 그 녀석들을 뿌리치고 온 것이다.,
+MID_SE_Ism_Pep_S_007,S,,페페,089Later5y,死,정말이지. 짐이 다그시온에서<br>얼마나 살았는지 모르는 건가.,
+MID_SE_Ism_Pep_S_008,S,,페페,089Later5y,呆れ2,뒷골목을 훤히 꿰고 있는 짐에게<br>본국에서 온 수행인들을 따돌리는 건 쉬운 일이다.,
+MID_SE_Ism_Pep_S_009,S,,페페,089Later5y,同意,……자연스럽게 이곳으로 발걸음이 향한 것도<br>제도에서 오래 산 덕분이지.,
+MID_SE_Ism_Pep_S_010,S,,페페,089Later5y,喜び同意,다그다 신전에 얽힌 이야기를 들은 적이 있기에<br>여기라면 그대를 만날 수 있을 거라 생각했느니라.,
+MID_SE_Ism_Pep_S_011,S,,,,,와 줘서 고맙다,<NCA>
+MID_SE_Ism_Pep_S_012,S,,,,,역시 페페다,<NCB>
+MID_SE_Ism_Pep_S_013,S,,페페,089Later5y,照れ,지…… 짐이 그러고 싶었을 뿐이니<br>감사 인사는 필요 없다. 신경 쓰지 말거라.,<ACA>
+MID_SE_Ism_Pep_S_014,S,,페페,089Later5y,歓喜_ペペ３部,"하하하! 당연한 말을 하다니!<br>뭐, 기분은 나쁘지 않구나!",<ACB>
+MID_SE_Ism_Pep_S_015,S,,페페,089Later5y,企み,……어쨌든 조금 있다가<br>수행인들한테 돌아가서 안심시켜 주어야겠구나.,
+MID_SE_Ism_Pep_S_016,S,,페페,089Later5y,企み,드디어 전쟁이 끝났군……<br>정말 기쁜 일이야.,
+MID_SE_Ism_Pep_S_017,S,,페페,089Later5y,期待,짐은 브리기트의 백성들만큼<br>다그다의 땅에 사는 사람들도 좋아한다.,
+MID_SE_Ism_Pep_S_018,S,,페페,089Later5y,通常,그렇기에 이 땅의 평화를 되찾을 때까지는<br>여기 머물겠다고 스스로에게 맹세했었지.,
+MID_SE_Ism_Pep_S_019,S,,이스마르,015_AHoodOff,同意,………………,
+MID_SE_Ism_Pep_S_020,S,,페페,089Later5y,同意,……짐은 국민들을 위해<br>본국으로 돌아가야 하느니라.,
+MID_SE_Ism_Pep_S_021,S,,,,,여기서 작별인가,<NCA>
+MID_SE_Ism_Pep_S_022,S,,페페,089Later5y,ギュッ閉じ,………………아니.<br>절대 아니다.,
+MID_SE_Ism_Pep_S_023,S,,페페,089Later5y,通常,구세주. 앞으로도 지상의 백성들을<br>구하고자 하는 의지가 그대에게 있는가?,
+MID_SE_Ism_Pep_S_024,S,,,,,물론이다,<NCA>
+MID_SE_Ism_Pep_S_025,S,,페페,NoFace,期待,좋다!<br>그럼 짐이 다스리는 나라로 오너라!,<RSDS>
+MID_SE_Ism_Pep_S_026,S,,페페,NoFace,期待,다그다의 땅과 브리기트의……<br>모든 백성들의 안녕을 위해서!,
+MID_SE_Ism_Pep_S_027,S,,페페,NoFace,歓喜,정령의 섬의 왕과 세상의 구세주!<br>둘이 함께라면 불가능이란 없다!,

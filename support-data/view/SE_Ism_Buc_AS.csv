@@ -1,0 +1,50 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Buc_A_001,A,,버커니어,046Later5y,喜び同意,"……기다리게 했군, 구세주.<br>병사들과 함께 단련하러 가자고.",
+MID_SE_Ism_Buc_A_002,A,,,,,상처투성이군,<NCA>
+MID_SE_Ism_Buc_A_003,A,,버커니어,046Later5y,驚き,음…… 내 몸 말인가.<br>대부분 오래된 상처라서 걱정할 필요 없다.,
+MID_SE_Ism_Buc_A_004,A,,버커니어,046Later5y,喜び,옛날에 전장에서 생긴 것들이지.<br>이젠 통증도 거의 없어.,
+MID_SE_Ism_Buc_A_005,A,,,,,역전의 용사군,<NCA>
+MID_SE_Ism_Buc_A_006,A,,,,,무리는 하지 마라,<NCB>
+MID_SE_Ism_Buc_A_007,A,,버커니어,046Later5y,同意,"……뭐, 상처를 입으면서도<br>살아 돌아온 건 맞다. 하지만……",<ACA>
+MID_SE_Ism_Buc_A_008,A,,버커니어,046Later5y,企み,걱정할 필요 없다고 말하지 않았나.<br>상처 수만큼 경험도 있는 거다. 하지만……,<ACB>
+MID_SE_Ism_Buc_A_009,A,,버커니어,046Later5y,同意,이렇게 규모가 큰 전쟁은<br>나도 본 적이 없군.,
+MID_SE_Ism_Buc_A_010,A,,버커니어,046Later5y,悲しみ否定,……이젠 이걸 전쟁이라고 불러도 되는 건지<br>잘 모르겠어.,
+MID_SE_Ism_Buc_A_011,A,,버커니어,046Later5y,困り,국가 간의 싸움이 아니라……<br>사람과 명계의 군세와의 싸움이니까 말이야.,
+MID_SE_Ism_Buc_A_012,A,,,,,심상치 않은 일인 건 분명하다,<NCA>
+MID_SE_Ism_Buc_A_013,A,,버커니어,046Later5y,悲しみ同意,그래…… 새삼스러운 일도 아니지만<br>나 같은 늙은이는 이해할 수 없군.,
+MID_SE_Ism_Buc_A_014,A,,버커니어,046Later5y,困り,지난 10년간…… 오랫동안 믿어 왔던 것들이<br>흔들리는 상황을 여러 번 겪었다.,
+MID_SE_Ism_Buc_A_015,A,,버커니어,046Later5y,ギュッ閉じ,내가 가장 경애하는 분을 잃고……<br>레다님과 함께 거대한 음모에 휘말렸지.,
+MID_SE_Ism_Buc_A_016,A,,버커니어,046Later5y,悲しみ同意,……나는 한때 신전의 인간이었다.<br>제국군에서 천인대장을 맡고 있었지.,
+MID_SE_Ism_Buc_A_017,A,,버커니어,046Later5y,落ち込み,그때는…… 세상이 이렇게<br>확 바뀔 거라고는 생각지도 못했어.,
+MID_SE_Ism_Buc_A_018,A,,이스마르,015_AHoodOff,悲しみ同意,………………,
+MID_SE_Ism_Buc_A_019,A,,버커니어,046Later5y,悲しみ同意,……상처는 아프지 않지만<br>가끔 발밑이 흔들리는 듯한 환상에 시달린다.,
+MID_SE_Ism_Buc_A_020,A,,버커니어,046Later5y,企み,신에게도 죽은 이에게도 빌 수 없지……<br>이럴 때 인간은 대체 무엇을 믿어야 하는가.,
+MID_SE_Ism_Buc_A_021,A,,,,,나를 믿어 주지 않겠어?,<NCA>
+MID_SE_Ism_Buc_A_022,A,,버커니어,046Later5y,驚き,당신을……? ……구세주라 불리는 사람이<br>애원하듯 말하다니.,
+MID_SE_Ism_Buc_A_023,A,,버커니어,046Later5y,企み,훗…… 마치 키예르모님을<br>섬기기로 결심했던 날 같군……,
+MID_SE_Ism_Buc_A_024,A,,버커니어,046Later5y,企み,그분도 검을 빼 들고 덤빈 나를<br>굴복시키고……,
+MID_SE_Ism_Buc_A_025,A,,버커니어,046Later5y,喜び同意,그 자리에서 『따라와 달라』라고 말씀하셨다.<br>엄청난 그릇 크기에 나도 모르게 웃어 버렸지……,
+MID_SE_Ism_Buc_A_026,A,,버커니어,046Later5y,同意,……당신은 역시 그릇이 큰 것 같군.<br>백성들의 소박한 신앙이라고 생각했는데……,
+MID_SE_Ism_Buc_A_027,A,,버커니어,046Later5y,喜び同意,나도 구세주의 그릇을<br>믿어 보겠어.,
+MID_SE_Ism_Buc_S_001,S,,버커니어,046Later5y,落ち込み,또……<br>나만……,
+MID_SE_Ism_Buc_S_002,S,,버커니어,046Later5y,嫌悪,믿었던 대로 당신은 세상을 구했다……<br>하지만 그로 인해 구세주가 희생되는 건 너무……!,
+MID_SE_Ism_Buc_S_003,S,,,,,버커니어,<NCA>
+MID_SE_Ism_Buc_S_004,S,,버커니어,046Later5y,驚き,……!<br>무사했나……!,
+MID_SE_Ism_Buc_S_005,S,,버커니어,046Later5y,落ち込み,……다행이군.<br>………………,
+MID_SE_Ism_Buc_S_006,S,,,,,기다려 준 건가,<NCA>
+MID_SE_Ism_Buc_S_007,S,,,,,걱정을 끼쳤군,<NCB>
+MID_SE_Ism_Buc_S_008,S,,버커니어,046Later5y,悲しみ否定,……미안하지만 아니다.,<ACA>
+MID_SE_Ism_Buc_S_009,S,,버커니어,046Later5y,嫌悪,……당신이 무사하길 빌기 위해<br>이곳에 온 게 아니다……,<ACB>
+MID_SE_Ism_Buc_S_010,S,,버커니어,046Later5y,ギュッ閉じ,난……<br>속죄를 위해 온 것이지.,
+MID_SE_Ism_Buc_S_011,S,,버커니어,046Later5y,悲しみ同意,당신이 사라지고…… 뻔뻔스럽게 또<br>나만 살아남았다고 생각했다.,
+MID_SE_Ism_Buc_S_012,S,,버커니어,046Later5y,嫌悪,키예르모님과 시도니아의 동포들을<br>잃은 날처럼…… 자책했지.,
+MID_SE_Ism_Buc_S_013,S,,버커니어,046Later5y,同意,하지만 당신의 얼굴을 보자……<br>구원받은 기분이 들더군.,
+MID_SE_Ism_Buc_S_014,S,,버커니어,046Later5y,死,고맙다.<br>……잘 돌아왔어.,
+MID_SE_Ism_Buc_S_015,S,,,,,그대도 무사해서 다행이다,<NCA>
+MID_SE_Ism_Buc_S_016,S,,버커니어,046Later5y,驚き,나 같은……<br>한심한 남자를 걱정해 주다니.,
+MID_SE_Ism_Buc_S_017,S,,버커니어,046Later5y,悲しみ同意,당신은 정말…… 그릇이 크군……,
+MID_SE_Ism_Buc_S_018,S,,,,,미소를 보여 줘,<NCA>
+MID_SE_Ism_Buc_S_019,S,,버커니어,046Later5y,驚き,……『미소』인가.<br>그래. 생각해 보면 난……,
+MID_SE_Ism_Buc_S_020,S,,버커니어,046Later5y,企み,키예르모님을 잃은 이후로<br>예전처럼 웃을 수 없게 됐지……,
+MID_SE_Ism_Buc_S_021,S,,버커니어,NoFace,安らぎ,하지만 지금은…… 신기하게도 유쾌한 기분이다.<br>구세주 앞에 있으면 마음이 가벼워지는군.,<RSDS>
+MID_SE_Ism_Buc_S_022,S,,버커니어,NoFace,喜び,나는 당신과 함께하며……<br>다시 미소 짓겠어.,

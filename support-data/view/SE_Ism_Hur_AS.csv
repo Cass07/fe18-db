@@ -1,0 +1,53 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Hur_A_001,A,,이스마르,015_AHoodOff,喜び,………………,
+MID_SE_Ism_Hur_A_002,A,,울턴드,027Later5y,焦り,"죄송합니다, 구세주님! 저희 가족이 저뿐만 아니라<br>당신께도 편지를 보냈다고……",
+MID_SE_Ism_Hur_A_003,A,,울턴드,027Later5y,嫌悪,"……아앗! 이미 읽고 계셨군요!<br>저기, 뭔가 실례되는 말을 쓰거나 하지는……",
+MID_SE_Ism_Hur_A_004,A,,,,,그대를 무사히 데려와 달라는군,<NCA>
+MID_SE_Ism_Hur_A_005,A,,울턴드,027Later5y,焦り,죄…… 죄송합니다! 세상을 구하는<br>사명을 짊어지고 계신 구세주님께……,
+MID_SE_Ism_Hur_A_006,A,,울턴드,027Later5y,悲しみ否定,저를 특별히 지켜 달라는 무례한 부탁을……!<br>부디 용서해 주세요!,
+MID_SE_Ism_Hur_A_007,A,,,,,무례하지 않다,<NCA>
+MID_SE_Ism_Hur_A_008,A,,,,,좋은 가족인 것 같다만,<NCB>
+MID_SE_Ism_Hur_A_009,A,,울턴드,027Later5y,苦笑い,정말인가요……?<br>배려해 주셔서 감사합니다……! 휴……,<ACA>
+MID_SE_Ism_Hur_A_010,A,,울턴드,027Later5y,苦笑い,"가, 감사합니다.<br>확실히 사이는 좋습니다만……",<ACB>
+MID_SE_Ism_Hur_A_011,A,,울턴드,027Later5y,苦笑い,"그…… 저희 가족은<br>스스럼없달까, 아니면 사람과의 거리가 가깝달까……",
+MID_SE_Ism_Hur_A_012,A,,울턴드,027Later5y,困り,예전에는 제도의 하층 지구에 살아서<br>유복함과는 거리가 멀었거든요.,
+MID_SE_Ism_Hur_A_013,A,,울턴드,027Later5y,落ち込み,……편지에는 다들 괜찮다고 쓰여 있지만<br>지금도 무사하려나…… 걱정이야……,
+MID_SE_Ism_Hur_A_014,A,,,,,원한다면 당장 가족 곁으로 돌아가도 된다,<NCA>
+MID_SE_Ism_Hur_A_015,A,,울턴드,027Later5y,焦り,"……! 자, 잠깐만요!<br>전 돌아가지 않아요.",
+MID_SE_Ism_Hur_A_016,A,,울턴드,027Later5y,真剣,끝까지 싸울 거예요!<br>처음부터…… 그럴 각오였어요.,
+MID_SE_Ism_Hur_A_017,A,,울턴드,027Later5y,同意,왜냐면 저한테는 저희 가족뿐만 아니라<br>모두가 살아가는 이 다그다의 땅도 중요하니까요.,
+MID_SE_Ism_Hur_A_018,A,,울턴드,027Later5y,怒り,싸우는 것도 지키는 것도<br>절대 포기하지 않겠어요!,
+MID_SE_Ism_Hur_A_019,A,,,,,가까워……,<NCA>
+MID_SE_Ism_Hur_A_020,A,,울턴드,027Later5y,焦り,앗…… 죄송합니다!<br>너무 가까웠네요!,
+MID_SE_Ism_Hur_A_021,A,,울턴드,027Later5y,照れ,전 의견이 있으면 예의도 갖추지 않고<br>저도 모르게 다 말해 버리거든요……,
+MID_SE_Ism_Hur_A_022,A,,울턴드,027Later5y,悲しみ否定,부끄럽네요. 센트리온씨뿐만 아니라<br>구세주님한테까지……,
+MID_SE_Ism_Hur_A_023,A,,,,,그게 그대의 매력이다,<NCA>
+MID_SE_Ism_Hur_A_024,A,,울턴드,027Later5y,照れ,"저, 정말요? 우와……<br>구세주님께 칭찬받을 줄이야……",
+MID_SE_Ism_Hur_A_025,A,,울턴드,027Later5y,喜び同意,감사합니다…… 그렇게 말씀하신다면<br>제 의견을 굽히지 않고 관철하겠어요.,
+MID_SE_Ism_Hur_A_026,A,,울턴드,027Later5y,歓喜_ウルタンド３部,세계의 평화를 되찾을 때까지……<br>당신과 함께 싸우겠습니다!,
+MID_SE_Ism_Hur_S_001,S,,울턴드,027Later5y,ギュッ閉じ,………………<br>구세주님…… 부디 무사히……,
+MID_SE_Ism_Hur_S_002,S,,,,,날 위해 기도하고 있나?,<NCA>
+MID_SE_Ism_Hur_S_003,S,,,,,눈을 떠 봐,<NCB>
+MID_SE_Ism_Hur_S_004,S,,울턴드,027Later5y,驚き,어……? 그 목소리는……<br>구세주님……?,
+MID_SE_Ism_Hur_S_005,S,,울턴드,027Later5y,照れ,돌아오셨군요……!<br>다행이다……!,
+MID_SE_Ism_Hur_S_006,S,,울턴드,027Later5y,照れ,다시는 못 만날 줄 알았는데……<br>도저히 포기할 수가 없어서……,
+MID_SE_Ism_Hur_S_007,S,,,,,거기 있는 냄비는 뭐지?,<NCA>
+MID_SE_Ism_Hur_S_008,S,,울턴드,027Later5y,喜び同意,이건…… 당신이 돌아오시길 빌며<br>준비한 요리예요.,
+MID_SE_Ism_Hur_S_009,S,,울턴드,027Later5y,同意,옛날에…… 여동생이 다그시온에서<br>길을 잃은 적이 있어요.,
+MID_SE_Ism_Hur_S_010,S,,울턴드,027Later5y,苦笑い,그때 저는 이 야채와 생선 조림이<br>담긴 냄비를 든 채 찾으러 갔는데,
+MID_SE_Ism_Hur_S_011,S,,울턴드,027Later5y,喜び同意,……맛있는 냄새를 따라온 체자리가<br>제 앞에 나타났죠.,
+MID_SE_Ism_Hur_S_012,S,,울턴드,027Later5y,喜び,그 일이 생각나서 지금까지<br>냄비를 들고 각지의 신전을 돌아다녔어요.,
+MID_SE_Ism_Hur_S_013,S,,울턴드,027Later5y,照れ,요리를 만들고 기도를 드리면…… 맛있는 냄새를 따라<br>당신이 돌아오실지도 모른다고 생각했거든요.,
+MID_SE_Ism_Hur_S_014,S,,,,,길을 잃지는 않았다,<NCA>
+MID_SE_Ism_Hur_S_015,S,,,,,냄새에 이끌렸다,<NCB>
+MID_SE_Ism_Hur_S_016,S,,울턴드,027Later5y,真剣,며칠 동안 행방불명이었으니<br>결국 그게 그거죠!,<ACA>
+MID_SE_Ism_Hur_S_017,S,,울턴드,027Later5y,照れ,후훗.<br>그럼 노력한 보람이 있네요.,<ACB>
+MID_SE_Ism_Hur_S_018,S,,울턴드,027Later5y,企み,"……저와 저희 가족, 그리고 당신이<br>무사해서……",
+MID_SE_Ism_Hur_S_019,S,,울턴드,027Later5y,企み,살아남아 평화로운 세상으로 돌아와서……<br>정말 다행이에요.,
+MID_SE_Ism_Hur_S_020,S,,울턴드,027Later5y,同意,더 이상 싸울 일도 뺏길 일도 없겠죠.<br>분명 행복한 나날이 기다리고 있을 거예요……,
+MID_SE_Ism_Hur_S_021,S,,울턴드,027Later5y,照れ,때로는 힘들어도…… 요리해서 다 같이 먹고 자는……<br>무엇과도 바꿀 수 없는 일상이……,
+MID_SE_Ism_Hur_S_022,S,,울턴드,027Later5y,企み,구세주님도 드디어 돌아오셨으니……<br>일단 밥부터 먹을까요?,
+MID_SE_Ism_Hur_S_023,S,,울턴드,NoFace,歓喜,"후후, 그럼 같이<br>이걸 먹자구요!",<RSDS>
+MID_SE_Ism_Hur_S_024,S,,울턴드,NoFace,期待,아시다시피<br>저는 사람과의 거리가 가까운 편이라,
+MID_SE_Ism_Hur_S_025,S,,울턴드,NoFace,照れ,앞으로…… 당신에게<br>더더욱 가까이 다가갈 거예요.,
+MID_SE_Ism_Hur_S_026,S,,울턴드,NoFace,歓喜,그러니 우선……<br>당신의 입맛부터 사로잡겠어요!,

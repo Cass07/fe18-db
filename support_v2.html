@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>파엠 만자천홍 데이터베이스</title>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+
+    <meta name="description" content="파엠 만자천홍 데이터베이스">
+    <meta property="og:title" content="파엠 만자천홍 데이터베이스">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="파엠 만자천홍 데이터베이스">
+    <meta property="og:site_name" content="파엠 만자천홍 데이터베이스">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/select2.min.css"/>
+
+<style>
+    /* ---- 기본(텍스트) 모드: v1 표와 같은 모양 ---- */
+    #talk .speaker-col { width: 100px; min-width: 100px; }
+    #talk .choice-speaker { color: #408ed0; }
+    #talk tr.line-highlight > td, #talk .p-line.line-highlight { background-color: #fff3cd; }
+    #talk .choice-opt { color: #408ed0; }
+    #talk .choice-key { display: inline-block; min-width: 1.4em; font-weight: 600; }
+    #talk tr.choice-first > td { border-top: 1px solid #adb5bd; }
+    #talk tr.choice-last > td { border-bottom: 1px solid #adb5bd; }
+    #talk .branch-tag {
+        display: inline-block; font-size: .75rem; color: #408ed0; border: 1px solid #408ed0;
+        border-radius: .25rem; padding: 0 .3rem; margin-right: .35rem; vertical-align: 1px;
+    }
+    #talk tr.branch > td:last-child, #talk .p-line.branch { border-left: 3px solid #9ec5ea; }
+    .flag-btn {
+        border: 0; background: none; padding: 0 .15rem; color: #6c757d; line-height: 1; vertical-align: baseline;
+    }
+    .flag-btn:hover { color: #0d6efd; }
+
+    /* ---- 초상화 모드 ---- */
+    #talk .p-line { display: flex; gap: .9rem; padding: .6rem .5rem; border-bottom: 1px solid #dee2e6; }
+    #talk .p-face { flex: 0 0 96px; width: 96px; height: 128px; border-radius: .35rem; background: #f1f3f5; overflow: hidden; }
+    #talk .p-face img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    #talk .p-face.empty { background: repeating-linear-gradient(45deg, #f1f3f5, #f1f3f5 6px, #e9ecef 6px, #e9ecef 12px); }
+    #talk .p-body { flex: 1 1 auto; min-width: 0; }
+    #talk .p-name { font-weight: 600; margin-bottom: .25rem; }
+    #talk .p-choice { padding: .6rem .5rem; border-top: 1px solid #adb5bd; border-bottom: 1px solid #adb5bd; background: #f8fbff; }
+    #talk .p-choice .p-name { color: #408ed0; }
+    @media (max-width: 576px) {
+        #talk .p-face { flex-basis: 72px; width: 72px; height: 96px; }
+    }
+
+    .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+</style>
+</head>
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/select2.min.js"></script>
+<script src="assets/js/kor-name-code.js"></script>
+<script src="assets/js/unit-list.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"
+        integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB"
+        crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"
+        integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13"
+        crossorigin="anonymous"></script>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light" id="navBar">
+    <div class="container-fluid" style="margin : 0 10px">
+        <a class="navbar-brand" href="index.html">만자천홍 데이터</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="container">
+    <br>
+    <div class="row">
+        <div class="col">
+            <h3>지원회화 뷰어 (Ver 2)</h3>
+        </div>
+    </div>
+    <div class="row">
+        <p>데이터마이닝 기반으로 만든거라 더미 데이터가 포함되어 있으니 스포 주의바랍니다<br>DLC 데이터는 여기에 안올라갈확률 매우높음 걔들은 원본 지회페이지를 참고해주세여</p>
+        <br>
+    </div>
+    <div class="row">
+        <div class="col">
+            <select id="character1" class="unit-dropdown" style="width: 100%"></select>
+            <select id="character2" class="unit-dropdown" style="width: 100%"></select>
+            <select id="rank" class="unit-dropdown" style="width: 100%"></select>
+        </div>
+    </div>
+    <div class="row mt-2">
+        <div class="col toolbar">
+            <button type="button" id="portraitBtn" class="btn btn-sm btn-outline-secondary" aria-pressed="false">
+                <i class="bi bi-person-square"></i> 초상화
+            </button>
+            <div class="btn-group btn-group-sm" role="group" aria-label="주인공">
+                <input type="radio" class="btn-check" name="hero" id="heroM" value="m" checked>
+                <label class="btn btn-outline-secondary" for="heroM">주인공 남</label>
+                <input type="radio" class="btn-check" name="hero" id="heroF" value="f">
+                <label class="btn btn-outline-secondary" for="heroF">주인공 여</label>
+            </div>
+            <div class="btn-group btn-group-sm d-none" role="group" aria-label="초상화 시점" id="eraGroup">
+                <input type="radio" class="btn-check" name="era" id="eraBefore" value="0" checked>
+                <label class="btn btn-outline-secondary" for="eraBefore">5년 전</label>
+                <input type="radio" class="btn-check" name="era" id="eraAfter" value="1">
+                <label class="btn btn-outline-secondary" for="eraAfter">5년 후</label>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <div id="talk"></div>
+        </div>
+    </div>
+    <div class="row">
+        <br>
+        <br>
+    </div>
+</div>
+
+<!-- 출력 조건 모달 -->
+<div class="modal fade" id="flagModal" tabindex="-1" aria-labelledby="flagModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="flagModalTitle">출력 조건</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="닫기"></button>
+            </div>
+            <div class="modal-body">
+                <p class="text-muted small mb-2" id="flagModalLine"></p>
+                <ul class="mb-0" id="flagModalBody"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/js/nav.js"></script>
+<script>
+    $(document).ready(function () {
+        NavInitiator.initiate();
+    });
+</script>
+</body>
+</html>
+
+<script>
+    const VIEW_DIR = 'support-data/view/';
+    const PORTRAIT_DIR = 'support-data/portrait/';
+    const FLAG_CSV = 'support-data/flag.csv';
+    const HERO_FACE = {m: '015_AHoodOff', f: '016_AHoodOff'};
+
+    // ---------- CSV ----------
+    // 따옴표 안의 쉼표·줄바꿈을 지원하는 최소 파서
+    function parseCsv(text) {
+        text = text.replace(/^﻿/, '');
+        const rows = [];
+        let row = [], field = '', i = 0, q = false;
+        while (i < text.length) {
+            const c = text[i];
+            if (q) {
+                if (c === '"') {
+                    if (text[i + 1] === '"') { field += '"'; i += 2; continue; }
+                    q = false; i++; continue;
+                }
+                field += c; i++; continue;
+            }
+            if (c === '"') { q = true; i++; continue; }
+            if (c === ',') { row.push(field); field = ''; i++; continue; }
+            if (c === '\r') { i++; continue; }
+            if (c === '\n') { row.push(field); rows.push(row); row = []; field = ''; i++; continue; }
+            field += c; i++;
+        }
+        if (field !== '' || row.length) { row.push(field); rows.push(row); }
+        const head = rows.shift() || [];
+        return rows.filter(r => r.length > 1).map(r => Object.fromEntries(head.map((h, k) => [h, r[k] || ''])));
+    }
+
+    function esc(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+    }
+
+    // 본문은 <br> 만 줄바꿈으로 살리고 나머지는 이스케이프
+    function textHtml(s) {
+        return s.split('<br>').map(esc).join('<br>');
+    }
+
+    // ---------- 대사 → 블록 ----------
+    // line: 일반 대사 (branch = 직전 선택지 중 해당 키를 골랐을 때만 나오는 <ACx> 대사)
+    // choice: 연속된 <NCx> 들
+    // <ACx> 는 보통 선택지 바로 뒤지만, 공통 대사 한두 줄 뒤에 오기도 해서 (SE_Ism_Guj_AS, SE_Ism_Led_AS) 위치는 그대로 둔다
+    function buildBlocks(rows) {
+        const blocks = [];
+        let lastChoice = null, i = 0;
+        while (i < rows.length) {
+            if (/^<NC[A-D]>/.test(rows[i].cmd)) {
+                const options = [];
+                let m;
+                while (i < rows.length && (m = /^<NC([A-D])>/.exec(rows[i].cmd))) {
+                    options.push({key: m[1], row: rows[i]});
+                    i++;
+                }
+                lastChoice = {type: 'choice', options};
+                blocks.push(lastChoice);
+                continue;
+            }
+            const ac = /^<AC([A-D])>/.exec(rows[i].cmd);
+            blocks.push({type: 'line', row: rows[i], branch: ac && lastChoice ? ac[1] : null});
+            i++;
+        }
+        return blocks;
+    }
+
+    function branchTag(b) {
+        return b.branch ? '<span class="branch-tag">' + b.branch + ' 선택 시</span>' : '';
+    }
+
+    // ---------- 초상화 ----------
+    function heroFace(face, hero) {
+        return face === HERO_FACE.m ? HERO_FACE[hero] : face;
+    }
+
+    // faceID / expr 가 'a|b' 이면 a = 5년 전, b = 5년 후 (3부). era 쪽을 먼저, 없으면 다른 쪽
+    function isDual(row) {
+        const f = row.faceID.split('|');
+        return f.length > 1 && f[0] !== f[1];
+    }
+
+    function portraitCandidates(row, hero, era) {
+        if (!row.faceID || row.faceID === 'NoFace' || !row.expr) return [];
+        const faces = row.faceID.split('|'), exprs = row.expr.split('|');
+        const c = faces.map((f, k) => PORTRAIT_DIR + encodeURIComponent(heroFace(f, hero)) + '/'
+            + encodeURIComponent(exprs[k] || exprs[0]) + '.png');
+        if (era && c.length > 1) c.unshift(c.splice(era, 1)[0]);
+        return c;
+    }
+
+    function faceHtml(row, hero, era) {
+        const c = portraitCandidates(row, hero, era);
+        if (!c.length) return '<div class="p-face empty"></div>';
+        return '<div class="p-face"><img alt="" loading="lazy" src="' + esc(c[0]) + '" data-alt="'
+            + esc(c.slice(1).join('\n')) + '" onerror="faceFallback(this)"></div>';
+    }
+
+    function faceFallback(img) {
+        const rest = (img.dataset.alt || '').split('\n').filter(Boolean);
+        if (rest.length) {
+            img.dataset.alt = rest.slice(1).join('\n');
+            img.src = rest[0];
+        } else {
+            img.parentNode.classList.add('empty');
+            img.remove();
+        }
+    }
+
+    // ---------- 출력 조건 ----------
+    function flagBtn(row) {
+        if (!row.flag.trim()) return '';
+        return ' <button type="button" class="flag-btn" title="출력 조건" data-line="' + row._no + '">'
+            + '<i class="bi bi-question-circle"></i></button>';
+    }
+
+    function speakerHtml(row) {
+        return esc(row.name) + flagBtn(row);
+    }
+
+    // ---------- 렌더링 ----------
+    function renderText(blocks) {
+        const out = ['<table class="table"><thead><tr><th class="speaker-col">화자</th><th>대사</th></tr></thead><tbody>'];
+        const tr = (row, cls, sp, txt) => out.push('<tr data-line="' + row._no + '" class="' + cls + '"><td class="speaker-col">'
+            + sp + '</td><td>' + txt + '</td></tr>');
+        blocks.forEach(b => {
+            if (b.type === 'line') {
+                tr(b.row, b.branch ? 'branch' : '', speakerHtml(b.row), branchTag(b) + textHtml(b.row.text));
+                return;
+            }
+            const multi = b.options.length > 1, n = b.options.length;
+            b.options.forEach((o, k) => {
+                const edge = (k === 0 ? ' choice-first' : '') + (k === n - 1 ? ' choice-last' : '');
+                tr(o.row, 'choice' + edge, '<span class="choice-speaker">선택지</span>' + flagBtn(o.row),
+                    '<span class="choice-opt">' + (multi ? '<span class="choice-key">' + o.key + '.</span>' : '')
+                    + textHtml(o.row.text) + '</span>');
+            });
+        });
+        out.push('</tbody></table>');
+        return out.join('');
+    }
+
+    function renderPortrait(blocks, hero, era) {
+        const out = [];
+        const line = (row, cls, tag) => out.push('<div class="p-line ' + cls + '" data-line="' + row._no + '">'
+            + faceHtml(row, hero, era) + '<div class="p-body"><div class="p-name">' + speakerHtml(row) + '</div><div>'
+            + (tag || '') + textHtml(row.text) + '</div></div></div>');
+        blocks.forEach(b => {
+            if (b.type === 'line') {
+                line(b.row, b.branch ? 'branch' : '', branchTag(b));
+                return;
+            }
+            const multi = b.options.length > 1;
+            out.push('<div class="p-choice"><div class="p-name">선택지</div>');
+            b.options.forEach(o => out.push('<div class="choice-opt" data-line="' + o.row._no + '">'
+                + (multi ? '<span class="choice-key">' + o.key + '.</span>' : '') + textHtml(o.row.text)
+                + flagBtn(o.row) + '</div>'));
+            out.push('</div>');
+        });
+        return out.join('');
+    }
+
+    $(function () {
+        const $c1 = $('#character1'), $c2 = $('#character2'), $rank = $('#rank');
+        const $talk = $('#talk'), $pBtn = $('#portraitBtn');
+        const csvCache = {};
+        let pairs = [], rows = [], isRestoring = false;
+        let portrait = false, hero = 'm', era = 0;
+        const $era = $('#eraGroup');
+        let flagKo = {};
+
+        // 출력 조건 번역 (flag,ko,files). 없거나 실패해도 원문 표시로 동작
+        fetch(FLAG_CSV).then(r => r.ok ? r.text() : '').then(t => {
+            parseCsv(t).forEach(r => { if (r.flag && r.ko.trim()) flagKo[r.flag.trim()] = r.ko.trim(); });
+        }).catch(() => {});
+
+        function fill($sel, items, placeholder) {
+            $sel.empty().append($('<option>').val('').text(placeholder));
+            items.forEach(v => $sel.append($('<option>').val(v).text(v)));
+            $sel.val('');
+        }
+
+        function updateQueryString(line) {
+            if (isRestoring) return;
+            const params = new URLSearchParams();
+            [['c1', $c1, KorNameCode.encode], ['c2', $c2, KorNameCode.encode], ['rank', $rank, v => v]].forEach(([key, $sel, encode]) => {
+                if ($sel.val()) params.set(key, encode($sel.val()));
+            });
+            if (portrait) params.set('p', '1');
+            if (hero === 'f') params.set('hero', 'f');
+            if (era) params.set('era', '1');
+            if (line !== undefined) params.set('line', line);
+            const query = params.toString();
+            history.replaceState(null, '', location.pathname + (query ? '?' + query : ''));
+        }
+
+        function selectIfExists($sel, value) {
+            if (!value || $sel.find('option').filter((i, o) => o.value === value).length === 0) return false;
+            $sel.val(value).trigger('change');
+            return true;
+        }
+
+        function currentFile() {
+            const p = pairs.find(x => x.name1 === $c1.val() && x.name2 === $c2.val());
+            return p && p.file;
+        }
+
+        function loadCsv(file) {
+            if (!csvCache[file]) {
+                csvCache[file] = fetch(VIEW_DIR + file + '.csv')
+                    .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+                    .then(t => parseCsv(t).map((r, k) => Object.assign(r, {_no: k + 1})));
+            }
+            return csvCache[file];
+        }
+
+        function render() {
+            const rank = $rank.val();
+            const list = rows.filter(r => r.rank === rank);
+            if (!rank || !list.length) {
+                $talk.empty();
+                return;
+            }
+            // 5년 전/후 둘 다 가능한 줄이 있을 때만 시점 버튼 표시
+            $era.toggleClass('d-none', !(portrait && list.some(isDual)));
+            const blocks = buildBlocks(list);
+            $talk.html(portrait ? renderPortrait(blocks, hero, era) : renderText(blocks));
+        }
+
+        function scrollToLine(line) {
+            if (!/^\d+$/.test(line || '')) return false;
+            const el = $talk.find('[data-line="' + line + '"]').first().closest('tr, .p-line, .p-choice')[0];
+            if (!el) return false;
+            $(el).addClass('line-highlight');
+            el.scrollIntoView({block: 'start'});
+            return true;
+        }
+
+        // 캐릭터 2 선택 → CSV 로드 → 랭크 목록 (CSV 등장 순서)
+        function onPair(done) {
+            rows = [];
+            fill($rank, [], '랭크');
+            $talk.empty();
+            const file = currentFile();
+            if (!file) { done && done(); return; }
+            loadCsv(file).then(list => {
+                if (file !== currentFile()) return;
+                rows = list;
+                fill($rank, [...new Set(list.map(r => r.rank))], '랭크');
+                done && done();
+            }).catch(e => {
+                $talk.html('<div class="alert alert-warning">' + esc(file) + '.csv 를 불러오지 못했습니다 (' + esc(e.message) + ')</div>');
+                done && done();
+            });
+        }
+
+        function setPortrait(on) {
+            portrait = on;
+            $pBtn.toggleClass('active btn-secondary', on).toggleClass('btn-outline-secondary', !on).attr('aria-pressed', on);
+        }
+
+        function restoreFromQueryString() {
+            const params = new URLSearchParams(location.search);
+            const line = params.get('line');
+            setPortrait(params.get('p') === '1');
+            hero = params.get('hero') === 'f' ? 'f' : 'm';
+            $(hero === 'f' ? '#heroF' : '#heroM').prop('checked', true);
+            era = params.get('era') === '1' ? 1 : 0;
+            $(era ? '#eraAfter' : '#eraBefore').prop('checked', true);
+            isRestoring = true;
+            const ok = selectIfExists($c1, KorNameCode.decode(params.get('c1')));
+            const c2 = ok && KorNameCode.decode(params.get('c2'));
+            if (!c2 || $c2.find('option').filter((i, o) => o.value === c2).length === 0) {
+                isRestoring = false;
+                updateQueryString();
+                return;
+            }
+            $c2.val(c2).trigger('change.select2');
+            onPair(() => {
+                const restored = selectIfExists($rank, params.get('rank'));
+                isRestoring = false;
+                updateQueryString(restored && scrollToLine(line) ? line : undefined);
+            });
+        }
+
+        $.getJSON('data/support-list.json', function (json) {
+            pairs = json;
+            const names = new Set(pairs.map(p => p.name1));
+            const ordered = UNIT_LIST.filter(u => names.has(u));
+            names.forEach(n => { if (!ordered.includes(n)) ordered.push(n); });
+            $('.unit-dropdown').select2();
+            fill($c1, ordered, '캐릭터 1');
+            fill($c2, [], '캐릭터 2');
+            fill($rank, [], '랭크');
+            restoreFromQueryString();
+        });
+
+        $c1.on('change', function () {
+            const partners = new Set(pairs.filter(p => p.name1 === $c1.val()).map(p => p.name2));
+            const ordered = UNIT_LIST.filter(u => partners.has(u));
+            partners.forEach(n => { if (!ordered.includes(n)) ordered.push(n); });
+            fill($c2, ordered, '캐릭터 2');
+            fill($rank, [], '랭크');
+            rows = [];
+            $talk.empty();
+            updateQueryString();
+        });
+
+        $c2.on('change', function () {
+            onPair();
+            updateQueryString();
+        });
+
+        $rank.on('change', function () {
+            render();
+            updateQueryString();
+        });
+
+        $pBtn.on('click', function () {
+            setPortrait(!portrait);
+            render();
+            updateQueryString();
+        });
+
+        $('input[name="hero"]').on('change', function () {
+            hero = this.value;
+            if (portrait) render();
+            updateQueryString();
+        });
+
+        $('input[name="era"]').on('change', function () {
+            era = Number(this.value);
+            if (portrait) render();
+            updateQueryString();
+        });
+
+        // 출력 조건 모달: ' AND ' 로 나눈 조건마다 flag.csv 의 ko 를 보여줌
+        // 'X' 와 '!X' 는 flag.csv 에서 별도 행. ko 가 비어 있으면 원문만 표시
+        const modal = new bootstrap.Modal(document.getElementById('flagModal'));
+        $talk.on('click', '.flag-btn', function () {
+            const row = rows.find(r => r._no === Number(this.dataset.line));
+            if (!row) return;
+            const conds = row.flag.trim().split(/\s+AND\s+/).map(s => s.trim()).filter(Boolean);
+            $('#flagModalLine').text((row.name || '선택지') + ' · ' + row.label);
+            $('#flagModalBody').html(conds.map((c, k) => {
+                const ko = flagKo[c];
+                const and = k ? '<span class="text-muted small me-1">AND</span>' : '';
+                if (!ko) return '<li>' + and + '<code>' + esc(c) + '</code></li>';
+                return '<li>' + and + esc(ko) + '<br>';
+            }).join(''));
+            modal.show();
+        });
+    });
+</script>

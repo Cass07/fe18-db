@@ -87,8 +87,21 @@
   },
   {
     "title" : "지원회화",
-    "href" : "support.html",
-    "child" : []
+    "href" : "",
+    "child" : [
+      {
+        "title" : "지원회화",
+        "href" : "support.html"
+      },
+      {
+        "title" : "지원회화 검색",
+        "href" : "support-search.html"
+      },
+      {
+          "title" : "지원회화 뷰어 (Ver 2)",
+          "href" : "support_v2.html"
+      }
+    ]
   },
   {
     "title" : "대사",

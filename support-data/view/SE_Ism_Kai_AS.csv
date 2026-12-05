@@ -1,0 +1,55 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Kai_A_001,A,,카이,017Later5y,悲しみ,………………,
+MID_SE_Ism_Kai_A_002,A,,카이,017Later5y,企み,아…… 구세주님.<br>이런 시간에 무슨 일이야?,
+MID_SE_Ism_Kai_A_003,A,,,,,카이야말로,<NCA>
+MID_SE_Ism_Kai_A_004,A,,카이,017Later5y,企み,………………<br>잠깐…… 생각을 하고 있었지.,
+MID_SE_Ism_Kai_A_005,A,,카이,017Later5y,企み,"나, 구세주님이 없는 동안에도 계속<br>망자와 싸워 왔어.",
+MID_SE_Ism_Kai_A_006,A,,카이,017Later5y,企み,히베이라 마을 사람들을 지키기 위해<br>밤낮없이 여기저기 뛰어다녔는데……,
+MID_SE_Ism_Kai_A_007,A,,카이,017Later5y,落ち込み,……눈앞에서 공격받는 사람을 지키지 못한<br>적이 있거든. 그때 일을 떠올리고 있었어.,
+MID_SE_Ism_Kai_A_008,A,,,,,지금도 괴롭나,<NCA>
+MID_SE_Ism_Kai_A_009,A,,카이,017Later5y,企み,가끔 그래. ……지난번 전투에서 지킨 마을의<br>주민한테 고맙다는 말을 들었는데……,
+MID_SE_Ism_Kai_A_010,A,,카이,017Later5y,悲しみ,구하지 못한 사람도 있다고 생각하니<br>대답을 못 하겠더라.,
+MID_SE_Ism_Kai_A_011,A,,카이,017Later5y,落ち込み,자신이 한심하다는 생각에……<br>짓눌려 버릴 것 같은 때도 있어.,
+MID_SE_Ism_Kai_A_012,A,,,,,평소에는 그래 보이지 않는다만,<NCA>
+MID_SE_Ism_Kai_A_013,A,,카이,017Later5y,同意,응.<br>나에겐 동료가 있으니까.,
+MID_SE_Ism_Kai_A_014,A,,카이,017Later5y,死,아무리 괴로운 일이 있어도<br>모두의 존재가 버팀목이 되어 줘.,
+MID_SE_Ism_Kai_A_015,A,,카이,017Later5y,期待,그래서…… 나도 모두를 위해<br>다시 일어서서 힘내자고 마음먹지.,
+MID_SE_Ism_Kai_A_016,A,,카이,017Later5y,苦笑い,……나도 모르게 말이 많아지네.<br>밤이라서 그런가……,
+MID_SE_Ism_Kai_A_017,A,,카이,017Later5y,企み,게다가…… 당신이라면<br>왠지 뭐든 받아 줄 것 같아서.,
+MID_SE_Ism_Kai_A_018,A,,,,,동료니까 당연하다,<NCA>
+MID_SE_Ism_Kai_A_019,A,,,,,언제든지 의지해 줘,<NCB>
+MID_SE_Ism_Kai_A_020,A,,카이,017Later5y,歓喜_カイ３部,"……헤헤, 맞아!<br>우리는 동료지. 고마워.",<ACA>
+MID_SE_Ism_Kai_A_021,A,,카이,017Later5y,歓喜_カイ３部,"……헤헤, 고마워.<br>정말 의지하고 있어.",<ACB>
+MID_SE_Ism_Kai_A_022,A,,카이,017Later5y,喜び,"표현은 잘 못하겠지만, 구세주님은<br>강할 뿐만 아니라 그릇도 큰 것 같아.",
+MID_SE_Ism_Kai_A_023,A,,카이,017Later5y,期待,우리 모두를 소중히 대하고……<br>지탱해 주니까 말이야.,
+MID_SE_Ism_Kai_A_024,A,,카이,017Later5y,真剣,……좋아!<br>지금부터 훈련장 갔다 올게!,
+MID_SE_Ism_Kai_A_025,A,,카이,017Later5y,真剣,밤이 늦었지만 가만히 있을 수가 없어.<br>더 강해져서 모두를 지키고 싶거든.,
+MID_SE_Ism_Kai_A_026,A,,,,,나도 같이 가겠다,<NCA>
+MID_SE_Ism_Kai_A_027,A,,카이,017Later5y,ニコ,……응!<br>당신과 함께라면 분명 좋은 단련이 될 거야!,
+MID_SE_Ism_Kai_S_001,S,,카이,017Later5y,焦り,……구세주님!<br>구세주님~!!,
+MID_SE_Ism_Kai_S_002,S,,카이,017Later5y,喜び,와아…… 역시 구세주님 맞네!<br>갑자기 모습이 보여서 놀랐어. 돌아왔구나!,
+MID_SE_Ism_Kai_S_003,S,,,,,걱정을 끼쳤군,<NCA>
+MID_SE_Ism_Kai_S_004,S,,,,,늦어서 미안하다,<NCB>
+MID_SE_Ism_Kai_S_005,S,,카이,017Later5y,歓喜_カイ３部,아하하.<br>난 전혀 걱정 안 했어!,<ACA>
+MID_SE_Ism_Kai_S_006,S,,카이,017Later5y,喜び否定,사과할 필요 없어.<br>이렇게 무사히 돌아왔잖아. 그리고……,<ACB>
+MID_SE_Ism_Kai_S_007,S,,카이,017Later5y,期待,"분명 살아서 다시 만날 수 있을 거라 믿었거든.<br>어서 와, 구세주님!",
+MID_SE_Ism_Kai_S_008,S,,,,,"다녀왔어, 카이",<NCA>
+MID_SE_Ism_Kai_S_009,S,,카이,017Later5y,喜び同意,"응! 맞다, 잠깐 이리로 와 봐.<br>여기서라면 잘 보이겠지.",
+MID_SE_Ism_Kai_S_010,S,,카이,017Later5y,喜び,다그시온 사람들이<br>건강하게 살아가는 모습이 말이야.,
+MID_SE_Ism_Kai_S_011,S,,카이,017Later5y,喜び,"저거 봐, 조금씩 원래 생활로 돌아가면서……<br>웃음이 많아지고 있어.",
+MID_SE_Ism_Kai_S_012,S,,카이,017Later5y,企み,우린 정말로 이긴 거야.<br>평화를…… 되찾은 거라고.,
+MID_SE_Ism_Kai_S_013,S,,카이,017Later5y,通常,하지만……<br>분명 세상에는 아직………………,
+MID_SE_Ism_Kai_S_014,S,,,,,구원해야 할 사람들이 있다,<NCA>
+MID_SE_Ism_Kai_S_015,S,,,,,그대는 계속 싸우겠지,<NCB>
+MID_SE_Ism_Kai_S_016,S,,카이,017Later5y,驚き,……!<br>나도…… 그렇게 생각해.,<ACA>
+MID_SE_Ism_Kai_S_017,S,,카이,017Later5y,驚き,! ……역시 구세주님은 대단하네.<br>내가 무슨 생각을 하는지 아는구나.,<ACB>
+MID_SE_Ism_Kai_S_018,S,,카이,017Later5y,通常,이제 망자들에게 겁먹을 필요는 없어졌지만<br>아직 고통받고 있는 사람들이 있어……,
+MID_SE_Ism_Kai_S_019,S,,카이,017Later5y,期待,그런 사람들을 위해<br>앞으로도 계속 싸워야 해.,
+MID_SE_Ism_Kai_S_020,S,,카이,017Later5y,通常,난…… 구세주님처럼<br>평화로운 세상을 지키는…… 큰 존재가 되고 싶어.,
+MID_SE_Ism_Kai_S_021,S,,카이,017Later5y,真剣,더욱더 강해져서…… 많은 사람들을 도울 거야.<br>어머니와 모두를 위해 다그다의 땅을 지키겠어!,
+MID_SE_Ism_Kai_S_022,S,,,,,미래의 장군감이군,<NCA>
+MID_SE_Ism_Kai_S_023,S,,카이,017Later5y,苦笑い,……『장군』?<br>거기까지는 생각하지 않았는데.,
+MID_SE_Ism_Kai_S_024,S,,카이,017Later5y,喜び同意,그래도……<br>목표로는 괜찮을 것 같네.,
+MID_SE_Ism_Kai_S_025,S,,카이,NoFace,喜び,"저기, 구세주님.<br>우린 서로 멀리 떨어지게 될지도 모르지만……",<RSDS>
+MID_SE_Ism_Kai_S_026,S,,카이,NoFace,死,난 반드시 당신과 어깨를 나란히 할 수 있을 정도로<br>큰 존재가 될 테니까 멀리서 지켜봐 줘.,
+MID_SE_Ism_Kai_S_027,S,,카이,NoFace,通常,그리고 언젠가 다시 당신과 함께 싸우겠어!<br>약속이야!,

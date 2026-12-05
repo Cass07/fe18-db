@@ -1,0 +1,52 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Dit_A_001,A,,디트리히,019Later5y,期待,………………<br>너인가. 조금 반가운 느낌이 드는군.,
+MID_SE_Ism_Dit_A_002,A,,,,,죽은 줄 알았다,<NCA>
+MID_SE_Ism_Dit_A_003,A,,,,,그대가 거점에 돌아온 게 며칠 만인지,<NCB>
+MID_SE_Ism_Dit_A_004,A,,디트리히,019Later5y,通常,그런가……,
+MID_SE_Ism_Dit_A_005,A,,,,,왜 바로 돌아오지 않았지?,<NCA>
+MID_SE_Ism_Dit_A_006,A,,디트리히,019Later5y,通常,"………………<br>구세주, 넌 이 싸움에서 무엇을 느끼지……?",
+MID_SE_Ism_Dit_A_007,A,,디트리히,019Later5y,喜び,난…… 매일 희열을 느끼고 있었다.<br>망자와의 싸움은 꽤 즐거웠으니까 말이야.,
+MID_SE_Ism_Dit_A_008,A,,디트리히,019Later5y,期待,이미 죽어서 사투를 벌이지 못한 강자와<br>과거에 나와 칼을 맞댔던 호적수……,
+MID_SE_Ism_Dit_A_009,A,,디트리히,019Later5y,期待,원래대로라면 결코 알지 못했을 옛 존재까지<br>되살아나서 내 영혼은 환희에 휩싸였다……,
+MID_SE_Ism_Dit_A_010,A,,디트리히,019Later5y,死,하지만 모든 일에는 끝이 있기 마련이지.<br>난 그 녀석들과의 싸움에 익숙해져 버렸다……,
+MID_SE_Ism_Dit_A_011,A,,디트리히,019Later5y,通常,처음에는 괜찮았지만……<br>횟수를 거듭할수록 지루해졌지.,
+MID_SE_Ism_Dit_A_012,A,,디트리히,019Later5y,困り,상대의 움직임과 역량의 한계가 보이기 시작한 거다.<br>죽은 자는 단련을 안 하니 눈에 띄는 변화도 없지.,
+MID_SE_Ism_Dit_A_013,A,,이스마르,015_AHoodOff,困り,………………,
+MID_SE_Ism_Dit_A_014,A,,디트리히,019Later5y,否定,역시 순수한 사투는……<br>산 자가 아니면 할 수 없어……,
+MID_SE_Ism_Dit_A_015,A,,디트리히,019Later5y,通常,죽은 자들만 있는 이 세상이<br>조금 지겨워졌다……,
+MID_SE_Ism_Dit_A_016,A,,디트리히,019Later5y,安らぎ,"훗, 그 여자가 『또 나를 거부하는 거냐』라며<br>따질 것 같지만……",
+MID_SE_Ism_Dit_A_017,A,,디트리히,019Later5y,通常,……내가 바로 돌아오지 않은 이유는<br>단지 변덕 때문이지.,
+MID_SE_Ism_Dit_A_018,A,,디트리히,019Later5y,通常,지루함을 달래기 위해 자지 않고 계속 적을 베었다.<br>내 영혼을 닳게 하면 그만큼 갈증이 해소되니까……,
+MID_SE_Ism_Dit_A_019,A,,,,,그만둬,<NCA>
+MID_SE_Ism_Dit_A_020,A,,,,,영혼을 소중히 해,<NCB>
+MID_SE_Ism_Dit_A_021,A,,디트리히,019Later5y,悪意_ディートリヒ３部,그럼 네가 내 갈증을 해소해 줘라……,<ACA>
+MID_SE_Ism_Dit_A_022,A,,디트리히,019Later5y,悪意_ディートリヒ３部,어디선가 들어 본 말이지만…… 그건 중요하지 않아.<br>난 영혼을 소중히 하기에 사투를 벌이는 것이지……!,<ACB>
+MID_SE_Ism_Dit_A_023,A,,이스마르,015_AHoodOff,焦り,………………!,
+MID_SE_Ism_Dit_A_024,A,,디트리히,019Later5y,通常,………………농담이다.<br>지금 너에게 그럴 마음이 없다는 것 정도는 알아.,
+MID_SE_Ism_Dit_A_025,A,,디트리히,019Later5y,通常,넌 세상을 구원하는 것밖에 생각하지 않으니……<br>내가 질릴 때까지 검을 쳐 내기만 하겠지.,
+MID_SE_Ism_Dit_A_026,A,,,,,이해해 줘서 고맙다,<NCA>
+MID_SE_Ism_Dit_A_027,A,,디트리히,019Later5y,否定,감사할 필요 없다……<br>사투를 벌일 가치가 있는 녀석은 아직 남아 있지.,
+MID_SE_Ism_Dit_A_028,A,,디트리히,019Later5y,真剣,발로르 녀석을 처치해서 죽은 자의 세상을 끝내고……<br>진정한 사투를 벌일 수 있는 세상으로 되돌리겠어.,
+MID_SE_Ism_Dit_S_001,S,,디트리히,019Later5y,死,구세주인가……,
+MID_SE_Ism_Dit_S_002,S,,,,,죽은 줄 알았나?,<NCA>
+MID_SE_Ism_Dit_S_003,S,,,,,반갑나?,<NCB>
+MID_SE_Ism_Dit_S_004,S,,디트리히,019Later5y,期待,훗……<br>널 걱정했던 건 아니다.,<ACA>
+MID_SE_Ism_Dit_S_005,S,,디트리히,019Later5y,期待,훗……<br>딱히 반가운 건 아니다.,<ACB>
+MID_SE_Ism_Dit_S_006,S,,디트리히,019Later5y,喜び,그저 너라는 존재를 생각하며<br>여기 서 있었을 뿐이지……,
+MID_SE_Ism_Dit_S_007,S,,디트리히,019Later5y,通常,내가 이 땅에 온 건 단순한 우연이었다.<br>순전히 즐거움을 위해…… 베고 또 베었지.,
+MID_SE_Ism_Dit_S_008,S,,디트리히,019Later5y,通常,그래서 세상의 앞날엔 관심 없었다.<br>멸망해도…… 상관없다고 생각했지.,
+MID_SE_Ism_Dit_S_009,S,,,,,그럼 왜 함께 싸워 준 거지?,<NCA>
+MID_SE_Ism_Dit_S_010,S,,디트리히,019Later5y,喜び,네가 있었기 때문이다……,
+MID_SE_Ism_Dit_S_011,S,,디트리히,019Later5y,期待,너를 만나지 않았다면 난 결국……<br>갈증을 견디지 못하고 이 땅을 떠났겠지.,
+MID_SE_Ism_Dit_S_012,S,,디트리히,019Later5y,喜び,그런데 세상의 구원이라는…… 사소한 일에 매달리는<br>너의 별난 모습에 끌렸다.,
+MID_SE_Ism_Dit_S_013,S,,디트리히,019Later5y,喜び,이상한 녀석이지만……<br>끝까지 지켜볼 수 있었기에 지금은 만족하고 있지.,
+MID_SE_Ism_Dit_S_014,S,,,,,아직 끝나지 않았다,<NCA>
+MID_SE_Ism_Dit_S_015,S,,,,,함께 가 주지 않겠나?,<NCB>
+MID_SE_Ism_Dit_S_016,S,,디트리히,019Later5y,通常,호오……<br>더 높은 목표가 있다는 뜻인가?,<ACA>
+MID_SE_Ism_Dit_S_017,S,,디트리히,019Later5y,通常,뭐……?<br>아직 내 힘이 필요한 건가?,<ACB>
+MID_SE_Ism_Dit_S_018,S,,디트리히,019Later5y,安らぎ,………………,
+MID_SE_Ism_Dit_S_019,S,,디트리히,019Later5y,歓喜_ディートリヒ３部,"좋다, 어울려 주지.<br>하지만 그 전에 나랑 싸워라……!",
+MID_SE_Ism_Dit_S_020,S,,이스마르,015_AHoodOff,真剣,………………!,
+MID_SE_Ism_Dit_S_021,S,,디트리히,NoFace,歓喜,"아아…… 그래, 이거야!<br>만족스럽군…… 영혼이 전율한다……!",<RSDS>
+MID_SE_Ism_Dit_S_022,S,,디트리히,NoFace,期待,"누구나 죽음을 맞기 때문에……<br>생명, 그리고 아름다움을 느낄 수 있지……!",
+MID_SE_Ism_Dit_S_023,S,,디트리히,NoFace,歓喜,"그러므로 난 춤추고…… 또 춤출 것이다!<br>구세주, 너와 함께 말이야……!",

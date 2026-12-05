@@ -1,0 +1,45 @@
+﻿label,rank,flag,name,faceID,expr,text,cmd
+MID_SE_Ism_Sci_A_001,A,,시로코,047Later5y,同意,………………,
+MID_SE_Ism_Sci_A_002,A,,,,,혼자라니 별일이군,<NCA>
+MID_SE_Ism_Sci_A_003,A,,시로코,047Later5y,喜び同意,……구세주인가. 방금 전까지<br>아름다운 여성의 방에 있었다.,
+MID_SE_Ism_Sci_A_004,A,,시로코,047Later5y,同意,………………<br>이건 혼잣말이다만……,
+MID_SE_Ism_Sci_A_005,A,,시로코,047Later5y,同意,누군가와 함께 아침을 기다려도……<br>먹구름 같은 쓸쓸함에 휩싸일 때가 있지.,
+MID_SE_Ism_Sci_A_006,A,,시로코,047Later5y,否定,난 부모님의 얼굴을 모르기에<br>여신 칼라님에게서 어머니의 모습을 찾았지만……,
+MID_SE_Ism_Sci_A_007,A,,시로코,047Later5y,落ち込み,그래도 여전히 채워지지 않더군……<br>마음에 고독이라는 균열이 생긴 것이다.,
+MID_SE_Ism_Sci_A_008,A,,시로코,047Later5y,企み,이 어찌할 수 없는 공허함을 안고……<br>때때로 오늘처럼 하늘을 바라보며 밤을 보내지.,
+MID_SE_Ism_Sci_A_009,A,,시로코,047Later5y,企み,"내 이런 모습을……<br>어떻게 생각하나, 구세주?",
+MID_SE_Ism_Sci_A_010,A,,,,,혼잣말이 아니었나,<NCA>
+MID_SE_Ism_Sci_A_011,A,,시로코,047Later5y,喜び同意,……바람은 제멋대로라 불고 싶은 대로 분다.<br>그냥 물어보고 싶어져서 말이야.,
+MID_SE_Ism_Sci_A_012,A,,시로코,047Later5y,同意,난 전부터……<br>당신에게 친밀감을 느꼈지.,
+MID_SE_Ism_Sci_A_013,A,,시로코,047Later5y,死,"태어날 때부터 바람이었던 이 시로코와……<br>갑자기 다그다의 땅에 내려온 ""사자"".",
+MID_SE_Ism_Sci_A_014,A,,시로코,047Later5y,通常,닮았다고 생각하지 않나? 사실 당신의 바람은<br>어딘지 모르게 세상과 동떨어진 느낌이 든다.,
+MID_SE_Ism_Sci_A_015,A,,시로코,047Later5y,企み,인간답지 않아. ……그래서<br>내 입도 가벼워진 것일지도 모르겠어.,
+MID_SE_Ism_Sci_A_016,A,,시로코,047Later5y,通常,"구세주, 가족은 있나?<br>부모님은?",
+MID_SE_Ism_Sci_A_017,A,,,,,뭐라고 해야 할지……,<NCA>
+MID_SE_Ism_Sci_A_018,A,,,,,지금은………………,<NCB>
+MID_SE_Ism_Sci_A_019,A,,시로코,047Later5y,安らぎ,"훗…… 수수께끼가 많군.<br>뭐, 캐묻지 않도록 하지.",<ACA>
+MID_SE_Ism_Sci_A_020,A,,시로코,047Later5y,安らぎ,……그런가.<br>뭐…… 캐묻지 않도록 하지.,<ACB>
+MID_SE_Ism_Sci_A_021,A,,시로코,047Later5y,喜び否定,직업상 평소 같았으면 파고들었겠지만……<br>역시 지금은 이 조용한 밤을 즐기고 싶다.,
+MID_SE_Ism_Sci_A_022,A,,시로코,047Later5y,企み,당신과…… 이대로 아침까지……,
+MID_SE_Ism_Sci_S_001,S,,시로코,047Later5y,死,♪♪ ♪……,
+MID_SE_Ism_Sci_S_002,S,,시로코,047Later5y,喜び同意,"……늦었군, 구세주.",
+MID_SE_Ism_Sci_S_003,S,,시로코,047Later5y,期待,"정말이지, 어딜 그렇게 돌아다닌 건가.<br>당신이 없으면 밤의 즐거움이 줄어든다고.",
+MID_SE_Ism_Sci_S_004,S,,,,,미안하다,<NCA>
+MID_SE_Ism_Sci_S_005,S,,시로코,047Later5y,悲しみ否定,"……아니, 사실은…… 당신이 없는 동안<br>꽁꽁 얼어붙는 듯한 기분이었다.",
+MID_SE_Ism_Sci_S_006,S,,시로코,047Later5y,悲しみ否定,이대로 돌아오지 않는 건 아닐까……<br>하는 생각이 자꾸 들었지……,
+MID_SE_Ism_Sci_S_007,S,,시로코,047Later5y,企み,이상하지 않나? 이 뜨거운 다그다의 땅에서 뜨거운<br>사랑을 이야기하는 남자가…… 추위에 떨다니 말이야.,
+MID_SE_Ism_Sci_S_008,S,,,,,이상하지 않다,<NCA>
+MID_SE_Ism_Sci_S_009,S,,,,,이제 추위에 떨 일은 없을 거다,<NCB>
+MID_SE_Ism_Sci_S_010,S,,시로코,047Later5y,企み,훗…… 그렇게 진지하게 위로해 주니<br>어떻게 대답해야 할지 모르겠군.,<ACA>
+MID_SE_Ism_Sci_S_011,S,,시로코,047Later5y,喜び同意,그래…… 그렇겠지.<br>당신은 따뜻한 사람이야.,<ACB>
+MID_SE_Ism_Sci_S_012,S,,시로코,047Later5y,落ち込み,……지금부터 또 어디론가 떠날 생각인가?<br>왠지 그럴 것 같군.,
+MID_SE_Ism_Sci_S_013,S,,시로코,047Later5y,落ち込み,당신은 나처럼 한곳에 머무르지 않는 바람……<br>아니…… 철새이니까.,
+MID_SE_Ism_Sci_S_014,S,,,,,도움이 필요한 사람들을 찾아 나설 거다,<NCA>
+MID_SE_Ism_Sci_S_015,S,,시로코,047Later5y,企み,그런가…… 정말 당신은……<br>나쁜 사람이야.,
+MID_SE_Ism_Sci_S_016,S,,시로코,047Later5y,企み,또 그렇게……<br>날 두고 가지 말아 줘.,
+MID_SE_Ism_Sci_S_017,S,,이스마르,015_AHoodOff,悲しみ同意,………………,
+MID_SE_Ism_Sci_S_018,S,,시로코,047Later5y,企み,"……하하, 미녀들한테 듣던 말을<br>이 내가 할 줄이야.",
+MID_SE_Ism_Sci_S_019,S,,시로코,047Later5y,企み,구세주 앞에서는<br>참 형편없어지는군……,
+MID_SE_Ism_Sci_S_020,S,,시로코,047Later5y,同意,"좋아, 말리지 않겠다.<br>하지만 그 대신……",
+MID_SE_Ism_Sci_S_021,S,,시로코,NoFace,期待,당신이 세상을 돌아다닐 거라면……<br>나도 가지. 함께 거센 열풍이 되자고.,<RSDS>
+MID_SE_Ism_Sci_S_022,S,,시로코,NoFace,喜び,"난 뜨거운 사랑을 싣고 선선하게 부는 바람……<br>""은우박의 시라쿠시오""니까 말이야.",
