@@ -22,6 +22,11 @@
         "title": "성장 시드 계산기",
         "href": "growth-seed.html",
         "child": []
+      },
+      {
+        "title": "영입 초기 스탯 계산기",
+        "href": "recruit-stat.html",
+        "child": []
       }
     ]
   },
