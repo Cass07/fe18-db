@@ -141,6 +141,14 @@
         </div>
     </div>
     <div class="row setting-row align-items-center">
+        <div class="col-auto" id="diff-box">
+            <span class="info-label">난이도</span>
+            <select id="diff-select" class="form-select form-select-sm d-inline-block w-auto">
+                <option value="normal">노멀</option>
+                <option value="hard">하드</option>
+                <option value="lunatic" selected>루나틱</option>
+            </select>
+        </div>
         <div class="col-auto">
             <label><input type="checkbox" id="class-mod" checked> 병종 보정 포함</label>
         </div>
@@ -163,9 +171,12 @@
                 한 번의 레벨업에서 오른 능력치가 최소 개수(대부분 2, 3부는 캐릭터별)보다 적으면, 이번에 오르지 않은 능력치 중 경험치가 높은 순으로 1씩 올리고 그 능력치의 경험치를 0으로 만듭니다.<br>
                 경험치가 같으면 <b>HP → 힘 → 마력 → 기술 → 속도 → 행운 → 수비 → 마방 → 매력</b> 순서로 먼저 오릅니다(게임 내부 능력치 순서).</li>
             <li>성장률 = 개인 성장률 + 그 레벨의 병종 성장률 보정 + 탈것 인연 레벨 보너스(기마 병종일 때).</li>
+            <li>표시 능력치 = 기본 능력치 + <b>난이도 보정</b> + 레벨업 증가 + 병종 보정 + 탈것 보너스.
+                난이도 보정은 캐릭터별로 노멀/하드/루나틱 값이 따로 있으며, 유닛이 만들어질 때의 난이도로 정해집니다(이스마르는 난이도마다 다르고, 홍화·트로이아는 세 난이도 모두 같은 값. 난이도 선택은 값이 다른 유닛에서만 표시).</li>
             <li>병종은 캐릭터별 성장 리스트에서 영입 레벨 이하의 마지막 병종입니다. 1부는 중급직까지, 2·3부는 상급직까지만 반영됩니다.</li>
             <li>기술레벨: 자동 성장 대상 기술은 영입 레벨에 맞는 경험치까지 오르고, 거쳐 온 병종의 최소 기술레벨보다 낮은 기술은 그 레벨까지 오릅니다.</li>
-            <li><b>고정 스탯 영입</b>: 루트 진행 중 정해진 레벨로 합류합니다. 성장률 × 1.0으로 계산하고, 장비는 초기 장비, 기술레벨은 초기값 그대로입니다.</li>
+            <li><b>고정 스탯 영입</b>: 루트 진행 중 정해진 레벨로 합류합니다. 성장률 × 1.0으로 계산하고, 장비는 초기 장비, 기술레벨은 초기값 그대로입니다.
+                레벨업 계산은 성장 리스트의 병종(최상급직 포함)으로 하지만, 합류할 때 병종은 캐릭터 기본 병종으로 돌아갑니다(예: 아스완 Lv45 이상 = 마스터 아처까지 계산, 스나이퍼로 합류).</li>
         </ul>
     </div>
     <br>
@@ -245,18 +256,18 @@
                 const id = latest(classList, L, v => classes[v] && num(classes[v].rank) <= rankCap);
                 return classes[id] || classes[u.default_class];
             };
-            const mountAt = L => {
-                const j = classAt(L);
+            const mountFor = j => {
                 if (personMount && num(j.deploy) === 2 && j.mount && num(j.mount_type) === num(personMount.type)) return personMount;
                 const jm = j.mount ? mounts[j.mount] : null;
                 return jm && num(jm.grow_flag) !== 0 ? jm : null;
             };
-            const bondAt = L => {
+            const mountAt = L => mountFor(classAt(L));
+            const bondFor = (L, m) => {
                 if (ownRank.length) return num(latest(ownRank, L)) || 0;
-                const m = mountAt(L);
                 if (!m) return 0;
                 return num(latest(lvList(C['bond_list_' + m.type]), L)) || 0;
             };
+            const bondAt = L => bondFor(L, mountAt(L));
 
             const acc = Array(9).fill(0), gain = Array(9).fill(0);
             const forced = Array(9).fill(0);
@@ -292,7 +303,10 @@
                 }
             }
 
-            const job = classAt(level), mount = mountAt(level), bond = bondAt(level);
+            // 고정 영입(0x6d9c40, 생성 모드 1)은 Unit::Create 0x6d3620에서 병종을 Person 兵種으로 되돌린다.
+            // 레벨업 계산은 성장 리스트 병종(최상급직 포함)으로 하지만, 합류 병종은 Person 兵種이다.
+            const job = fixed ? (classes[u.default_class] || classAt(level)) : classAt(level);
+            const mount = mountFor(job), bond = bondFor(level, mount);
             const mounted = !!(mount && num(job.deploy) === 2 && job.mount);
             const mountBonus = mounted && bond >= 1 ? nums(mount['bonus' + bond]) : Array(9).fill(0);
 
@@ -435,7 +449,14 @@
 
             const base = STAT_KEYS.map(k => num(u['base_' + k]));
             const cls = STAT_KEYS.map(k => num(r.job['mod_' + k]));
-            const total = STAT_KEYS.map((k, i) => base[i] + r.gain[i] + (useClass ? cls[i] : 0) + (useMount && hasMountBonus ? r.mountBonus[i] : 0));
+            const diffKey = $('#diff-select').val() || 'lunatic';
+            const diff = nums(u['diff_' + diffKey]);
+            while (diff.length < 9) diff.push(0);
+            const hasDiff = diff.some(v => v !== 0);
+            // 난이도별 값이 다른 유닛만 난이도 선택을 보여 준다
+            const diffVaries = ['normal', 'hard', 'lunatic'].map(d => String(u['diff_' + d] ?? '')).some((v, _, a) => v !== a[0]);
+            $('#diff-box').toggle(diffVaries);
+            const total = STAT_KEYS.map((k, i) => base[i] + diff[i] + r.gain[i] + (useClass ? cls[i] : 0) + (useMount && hasMountBonus ? r.mountBonus[i] : 0));
             const idx = DISP_KEYS.map(k => STAT_KEYS.indexOf(k));
 
             let html = '';
@@ -444,6 +465,8 @@
             if (!fixed && lvIn < num(u.min_level)) notes.push(`최저 레벨 ${num(u.min_level)} 적용`);
             if (fixed && u.fixed_note) notes.push(u.fixed_note);
             if (selectable && lvIn > num(u.fixed_level)) notes.push('자동 성장 선택 시');
+            const lastJob = r.history[r.history.length - 1].job;
+            if (lastJob !== r.job) notes.push(`성장 계산은 ${lastJob.name}까지, 합류 병종은 ${r.job.name}`);
             html += `<div class="mb-2"><b>${u.name}</b> · Lv <b>${r.level}</b> · <b>${r.job.name}</b>`;
             if (r.mounted) html += ` · 탈것 <b>${r.mount.name}</b> (인연 Lv <b>${r.bond}</b>)`;
             if (notes.length) html += ` <small class="text-muted">(${notes.join(', ')})</small>`;
@@ -459,6 +482,12 @@
                 html += '</tr>';
             };
             row('기본 능력치', base, false);
+            if (hasDiff) {
+                // 선택한 난이도와 같은 보정값을 쓰는 난이도를 모두 표시 (예: 노멀, 하드, 루나틱)
+                const DIFF_NAME = {normal: '노멀', hard: '하드', lunatic: '루나틱'};
+                const same = Object.keys(DIFF_NAME).filter(d => String(u['diff_' + d] ?? '') === String(u['diff_' + diffKey] ?? ''));
+                row(`난이도 보정 (${same.map(d => DIFF_NAME[d]).join(', ')})`, diff, true);
+            }
             row('레벨업 증가', r.gain, true);
             if (useClass) row(`병종 보정 (${r.job.name})`, cls, true);
             if (useMount && hasMountBonus) row(`탈것 보너스 (인연 Lv${r.bond})`, r.mountBonus, true);
@@ -520,7 +549,7 @@
                 $('#level-input').val(Math.min(levelRange()[1], num($('#level-input').val()) + 1));
                 render();
             });
-            $('#class-mod, #mount-mod').on('change', render);
+            $('#class-mod, #mount-mod, #diff-select').on('change', render);
             Spoiler.init(refreshUnitSelect);
         }
 
